@@ -1,6 +1,6 @@
 name	x	y	z	size	anat_label	anat_label_abbreviation	atlas_id	lobe_group	anat_hemisphere	tissue_type	atlas_label_AAL3_coarse
 J1	-20.728	-28.549	-11.967	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
-J2	-24.333	-30.092	-11.363	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
+J2	-24.333	-30.092	-11.363	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	mtl_ctx
 J3	-27.929	-31.609	-10.697	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
 J4	-31.523	-33.093	-9.985	5.026548245743669	hippocampus	HiF	2381	Temporal Lobe	Left	White Matter	hippocampus
 J5	-35.094	-34.524	-9.254	5.026548245743669	lateral ventricle	LV	721	Subcortical	Left	Unknown	hippocampus
@@ -125,10 +125,10 @@ RL9	39.644	-74.308	0.006	5.026548245743669	middle occipital gyrus - ventroanteri
 RL10	42.906	-75.565	-0.212	5.026548245743669	middle occipital gyrus - ventroanterior	MOcG_vAnt	1434	Occipital Lobe	Right	Gray Matter	occ
 RL11	46.123	-76.751	-0.424	5.026548245743669	middle occipital gyrus - ventroanterior	MOcG_vAnt	1434	Occipital Lobe	Right	Gray Matter	occ
 RL12	49.282	-77.84	-0.622	5.026548245743669	middle occipital gyrus - ventroanterior	MOcG_vAnt	1434	Occipital Lobe	Right	Gray Matter	occ
-RJ1	27.158	-35.619	-8.337	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	hippocampus
-RJ2	30.68	-36.49	-8.133	5.026548245743669	hippocampus	HiF	2380	Temporal Lobe	Right	White Matter	hippocampus
-RJ3	34.219	-37.41	-7.934	5.026548245743669	hippocampus	HiF	2380	Temporal Lobe	Right	White Matter	hippocampus
-RJ4	37.757	-38.306	-7.706	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	hippocampus
+RJ1	27.158	-35.619	-8.337	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	mtl_ctx
+RJ2	30.68	-36.49	-8.133	5.026548245743669	hippocampus	HiF	2380	Temporal Lobe	Right	White Matter	mtl_ctx
+RJ3	34.219	-37.41	-7.934	5.026548245743669	hippocampus	HiF	2380	Temporal Lobe	Right	White Matter	mtl_ctx
+RJ4	37.757	-38.306	-7.706	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	mtl_ctx
 RJ5	41.23	-39.196	-7.501	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	ltc
 RJ6	44.71	-40.082	-7.394	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	ltc
 RJ7	48.219	-40.937	-7.37	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	ltc

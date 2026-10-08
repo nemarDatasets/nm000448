@@ -57,8 +57,8 @@ C7	53.56	5.875	13.225	5.026548245743669	precentral gyrus - inferior	PrG_Mid	2144
 C8	55.543	6.958	16.453	5.026548245743669	precentral gyrus - inferior	PrG_Mid	1144	Frontal Lobe	Right	Gray Matter	motor
 C9	57.523	8.072	19.682	5.026548245743669	precentral gyrus - inferior	PrG_Mid	2144	Frontal Lobe	Right	White Matter	motor
 C10	59.489	9.149	22.902	5.026548245743669	precentral gyrus - inferior	PrG_Mid	1144	Frontal Lobe	Right	Gray Matter	ifg
-A1	21.937	-6.33	-25.188	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
-A2	24.798	-4.964	-24.795	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
+A1	21.937	-6.33	-25.188	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
+A2	24.798	-4.964	-24.795	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
 A3	27.69	-3.573	-24.392	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	hippocampus
 A4	30.636	-2.182	-24.019	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	amygdala
 A5	33.505	-0.868	-23.624	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	amygdala
@@ -91,7 +91,7 @@ V5	48.852	12.462	-8.887	5.026548245743669	superior temporal gyrus - anterior	STG
 V6	51.837	12.914	-7.821	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1324	Temporal Lobe	Right	Gray Matter	tpole
 V7	54.801	13.539	-6.625	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1324	Temporal Lobe	Right	Gray Matter	tpole
 V8	57.784	14.369	-5.321	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1324	Temporal Lobe	Right	Gray Matter	tpole
-H1	26.413	-19.372	-17.631	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
+H1	26.413	-19.372	-17.631	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
 H2	29.396	-18.555	-18.116	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
 H3	32.329	-17.749	-18.636	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	1354	Temporal Lobe	Right	Gray Matter	hippocampus
 H4	35.228	-16.943	-19.161	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	2354	Temporal Lobe	Right	White Matter	hippocampus

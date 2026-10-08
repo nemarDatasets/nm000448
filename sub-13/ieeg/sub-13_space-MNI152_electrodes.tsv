@@ -19,8 +19,8 @@ RH7	52.614	-9.494	-21.538	5.026548245743669	superior temporal gyrus - middle	STG
 RH8	56.082	-8.292	-22.043	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2326	Temporal Lobe	Right	White Matter	ltc
 RH9	59.574	-7.144	-22.624	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2336	Temporal Lobe	Right	White Matter	ltc
 RH10	63.045	-6.027	-23.24	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1336	Temporal Lobe	Right	Gray Matter	ltc
-RJ1	29.287	-26.845	-13.783	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
-RJ2	32.886	-26.855	-13.704	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
+RJ1	29.287	-26.845	-13.783	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
+RJ2	32.886	-26.855	-13.704	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
 RJ3	36.468	-26.951	-13.811	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	1354	Temporal Lobe	Right	Gray Matter	hippocampus
 RJ4	40.086	-27.119	-13.971	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	2354	Temporal Lobe	Right	White Matter	hippocampus
 RJ5	43.706	-27.293	-14.052	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	vtc
@@ -147,7 +147,7 @@ LI5	-48.977	10.737	1.808	5.026548245743669	pars opercularis - inferior	OplFG_Inf
 LI6	-51.78	11.259	3.937	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	ifg
 LI7	-54.574	11.72	6.088	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	ifg
 LI8	-57.369	12.142	8.251	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	ifg
-LH1	-26.417	-30.068	-12.432	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
+LH1	-26.417	-30.068	-12.432	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	mtl_ctx
 LH2	-29.948	-28.802	-12.194	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
 LH3	-33.449	-27.534	-11.955	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
 LH4	-36.947	-26.29	-11.783	5.026548245743669	lateral ventricle	LV	721	Subcortical	Left	Unknown	hippocampus

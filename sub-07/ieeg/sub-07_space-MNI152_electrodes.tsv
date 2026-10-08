@@ -51,7 +51,7 @@ I7	50.986	21.6	14.85	5.026548245743669	pars triangularis - posterior	TrIFG_Post	
 I8	52.939	24.224	17.142	5.026548245743669	pars triangularis - posterior	TrIFG_Post	1134	Frontal Lobe	Right	Gray Matter	ifg
 I9	54.81	26.872	19.358	5.026548245743669	pars triangularis - posterior	TrIFG_Post	1134	Frontal Lobe	Right	Gray Matter	ifg
 I10	56.664	29.548	21.478	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ifg
-W1	26.516	-34.686	-7.786	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	hippocampus
+W1	26.516	-34.686	-7.786	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	mtl_ctx
 W2	30.073	-35.795	-6.395	5.026548245743669	parahippocampal gyrus	PHG	1372	Temporal Lobe	Right	Gray Matter	hippocampus
 W3	33.764	-36.866	-4.921	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	hippocampus
 W4	37.56	-37.851	-3.412	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	hippocampus

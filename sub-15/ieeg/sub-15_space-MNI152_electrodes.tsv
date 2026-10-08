@@ -1,5 +1,5 @@
 name	x	y	z	size	anat_label	anat_label_abbreviation	atlas_id	lobe_group	anat_hemisphere	tissue_type	atlas_label_AAL3_coarse
-A1	20.937	2.18	-23.743	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	hippocampus
+A1	20.937	2.18	-23.743	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	mtl_ctx
 A2	24.635	1.815	-23.946	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	amygdala
 A3	28.299	1.482	-24.114	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	amygdala
 A4	31.955	1.173	-24.25	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	amygdala
@@ -23,11 +23,11 @@ H9	55.287	-23.231	-10.485	5.026548245743669	middle temporal gyrus - dorsoposteri
 H10	59.121	-22.839	-10.184	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	1340	Temporal Lobe	Right	Gray Matter	ltc
 H11	62.963	-22.341	-9.692	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	1340	Temporal Lobe	Right	Gray Matter	ltc
 H12	66.803	-21.727	-8.965	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	1340	Temporal Lobe	Right	Gray Matter	ltc
-J1	24.566	-39.364	-4.282	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	hippocampus
-J2	28.199	-39.628	-3.99	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	hippocampus
+J1	24.566	-39.364	-4.282	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	mtl_ctx
+J2	28.199	-39.628	-3.99	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	mtl_ctx
 J3	31.873	-39.728	-3.698	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	hippocampus
-J4	35.593	-39.631	-3.465	5.026548245743669	parahippocampal gyrus	PHG	1372	Temporal Lobe	Right	Gray Matter	hippocampus
-J5	39.368	-39.466	-3.253	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	hippocampus
+J4	35.593	-39.631	-3.465	5.026548245743669	parahippocampal gyrus	PHG	1372	Temporal Lobe	Right	Gray Matter	mtl_ctx
+J5	39.368	-39.466	-3.253	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	mtl_ctx
 J6	43.118	-39.443	-3.228	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	ltc
 J7	46.956	-39.518	-3.283	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2340	Temporal Lobe	Right	White Matter	ltc
 J8	50.848	-39.51	-3.224	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2340	Temporal Lobe	Right	White Matter	ltc

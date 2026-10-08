@@ -99,10 +99,10 @@ Wr7	55.316	-32.825	9.983	5.026548245743669	superior temporal gyrus - middle	STG_
 Wr8	58.846	-34.164	9.724	5.026548245743669	superior temporal gyrus - middle	STG_Mid	1326	Temporal Lobe	Right	Gray Matter	stg
 Wr9	62.346	-35.343	9.565	5.026548245743669	superior temporal gyrus - middle	STG_Mid	1326	Temporal Lobe	Right	Gray Matter	stg
 Wr10	65.815	-36.573	9.278	5.026548245743669	superior temporal gyrus - middle	STG_Mid	1326	Temporal Lobe	Right	Gray Matter	stg
-Fr1	19.011	-39.481	-9.189	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	hippocampus
-Fr2	22.495	-40.498	-8.889	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	hippocampus
-Fr3	25.968	-41.517	-8.6	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	hippocampus
-Fr4	29.465	-42.49	-8.537	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	hippocampus
+Fr1	19.011	-39.481	-9.189	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	mtl_ctx
+Fr2	22.495	-40.498	-8.889	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	mtl_ctx
+Fr3	25.968	-41.517	-8.6	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	mtl_ctx
+Fr4	29.465	-42.49	-8.537	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	mtl_ctx
 Fr5	33.008	-43.336	-8.694	5.026548245743669	fusiform gyrus - posterior	FuG_Post	1356	Temporal Lobe	Right	Gray Matter	vtc
 Fr6	36.639	-44.105	-8.892	5.026548245743669	fusiform gyrus - posterior	FuG_Post	1356	Temporal Lobe	Right	Gray Matter	vtc
 Fr7	40.405	-44.918	-9.001	5.026548245743669	fusiform gyrus - posterior	FuG_Post	1356	Temporal Lobe	Right	Gray Matter	vtc

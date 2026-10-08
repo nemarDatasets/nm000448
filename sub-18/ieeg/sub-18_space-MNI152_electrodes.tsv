@@ -11,10 +11,10 @@ A9	49.035	4.884	-26.823	5.026548245743669	superior temporal gyrus - anterior	STG
 A10	52.285	6.018	-27.762	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1336	Temporal Lobe	Right	Gray Matter	ltc
 A11	55.458	7.158	-28.673	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1336	Temporal Lobe	Right	Gray Matter	ltc
 A12	58.5	8.268	-29.432	5.026548245743669	Background	BKG	0	Background	n/a	n/a	tpole
-H1	19.792	-13.226	-22.655	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
-H2	22.742	-14.538	-21.81	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
-H3	25.669	-15.905	-21.037	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
-H4	28.524	-17.336	-20.283	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
+H1	19.792	-13.226	-22.655	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
+H2	22.742	-14.538	-21.81	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
+H3	25.669	-15.905	-21.037	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
+H4	28.524	-17.336	-20.283	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	mtl_ctx
 H5	31.354	-18.812	-19.465	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
 H6	34.209	-20.316	-18.608	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
 H7	37.119	-21.786	-17.726	5.026548245743669	parahippocampal gyrus	PHG	1372	Temporal Lobe	Right	Gray Matter	hippocampus
@@ -27,9 +27,9 @@ H13	55.892	-29.999	-13.232	5.026548245743669	middle temporal gyrus - middle	MTG_
 H14	59.035	-31.154	-12.399	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2338	Temporal Lobe	Right	White Matter	ltc
 H15	62.186	-32.287	-11.678	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2340	Temporal Lobe	Right	White Matter	ltc
 H16	65.325	-33.367	-10.993	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2338	Temporal Lobe	Right	White Matter	ltc
-J1	23.311	-32.656	-14.703	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	hippocampus
+J1	23.311	-32.656	-14.703	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	mtl_ctx
 J2	25.6	-35.395	-13.78	5.026548245743669	parahippocampal gyrus	PHG	1372	Temporal Lobe	Right	Gray Matter	vtc
-J3	27.879	-38.058	-12.747	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	hippocampus
+J3	27.879	-38.058	-12.747	5.026548245743669	parahippocampal gyrus	PHG	2372	Temporal Lobe	Right	White Matter	mtl_ctx
 J4	30.141	-40.687	-11.718	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	vtc
 J5	32.418	-43.342	-10.857	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1452	Occipital Lobe	Right	Gray Matter	vtc
 J6	34.793	-46.025	-10.174	5.026548245743669	fusiform gyrus - posterior	FuG_Post	1356	Temporal Lobe	Right	Gray Matter	vtc
