@@ -1,0 +1,17 @@
+# This file creates the base analysis environment.
+# The base environment covers tutorials, stimulus-feature generation, ERP/TRF technical validation,
+# and other non-Mayavi 3D brain-rendering tasks.
+#
+# Usage:
+#   conda env create -f base_environment.yml
+#   conda activate TSH-base
+name: TSH-base
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12.11
+  - pip
+  - pip:
+      - -r base_requirements.txt

@@ -1,0 +1,184 @@
+name	x	y	z	size	anat_label	anat_label_abbreviation	atlas_id	lobe_group	anat_hemisphere	tissue_type	atlas_label_AAL3_coarse
+U1	-3.55	-15.833	37.071	5.026548245743669	cingulate gyrus - posterior	CgG_Post	1191	Frontal Lobe	Left	Gray Matter	cing
+U2	-7.183	-16.162	37.887	5.026548245743669	cingulate gyrus - middle	CgG_Mid	2189	Frontal Lobe	Left	White Matter	cing
+U3	-10.854	-16.496	38.948	5.026548245743669	cingulate gyrus - middle	CgG_Mid	2189	Frontal Lobe	Left	White Matter	cing
+U4	-14.476	-16.877	40.244	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	cing
+U5	-17.894	-17.32	41.442	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	cing
+U6	-21.34	-17.787	42.452	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	cing
+U7	-24.884	-18.281	43.282	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	motor
+U8	-28.562	-18.797	43.992	5.026548245743669	precentral gyrus - superior	PrG_Inf1	1147	Frontal Lobe	Left	Gray Matter	motor
+U9	-32.188	-19.328	44.623	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	motor
+U10	-35.664	-19.772	45.253	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	somato
+U11	-39.063	-20.162	45.921	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	somato
+U12	-42.399	-20.509	46.64	5.026548245743669	postcentral gyrus - superior	PoG_Sup	2225	Parietal Lobe	Left	White Matter	somato
+U13	-45.681	-20.74	47.359	5.026548245743669	postcentral gyrus - superior	PoG_Sup	2225	Parietal Lobe	Left	White Matter	somato
+U14	-48.926	-20.88	48.044	5.026548245743669	postcentral gyrus - superior	PoG_Sup	2225	Parietal Lobe	Left	White Matter	somato
+U15	-52.161	-20.974	48.666	5.026548245743669	postcentral gyrus - superior	PoG_Sup	2225	Parietal Lobe	Left	White Matter	somato
+U16	-55.407	-21.009	49.286	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	parietal
+S1	-6.213	-24.707	52.214	5.026548245743669	paracentral lobule	PcL	1183	Frontal Lobe	Left	Gray Matter	motor
+S2	-9.373	-24.337	54.562	5.026548245743669	paracentral lobule	PcL	2183	Frontal Lobe	Left	White Matter	motor
+S3	-12.578	-24.036	56.976	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	motor
+S4	-15.774	-23.785	59.386	5.026548245743669	precentral gyrus - superior	PrG_Inf1	1147	Frontal Lobe	Left	Gray Matter	motor
+S5	-18.822	-23.326	61.609	5.026548245743669	precentral gyrus - superior	PrG_Inf1	1147	Frontal Lobe	Left	Gray Matter	motor
+S6	-21.747	-22.608	63.608	5.026548245743669	precentral gyrus - superior	PrG_Inf1	1147	Frontal Lobe	Left	Gray Matter	motor
+S7	-24.639	-21.686	65.457	5.026548245743669	precentral gyrus - superior	PrG_Inf1	1147	Frontal Lobe	Left	Gray Matter	motor
+S8	-27.546	-20.774	67.218	5.026548245743669	precentral gyrus - superior	PrG_Inf1	1147	Frontal Lobe	Left	Gray Matter	motor
+S9	-30.46	-19.959	68.952	5.026548245743669	precentral gyrus - superior	PrG_Inf1	2147	Frontal Lobe	Left	White Matter	motor
+S10	-33.373	-19.279	70.744	5.026548245743669	precentral gyrus - superior	PrG_Inf1	2147	Frontal Lobe	Left	White Matter	motor
+N1	-7.373	-62.469	34.42	5.026548245743669	precuneus - inferior	Pcu_Inf	2257	Parietal Lobe	Left	White Matter	precuneus
+N2	-10.907	-63.362	34.536	5.026548245743669	precuneus - inferior	Pcu_Inf	2257	Parietal Lobe	Left	White Matter	precuneus
+N3	-14.43	-64.232	34.721	5.026548245743669	precuneus - inferior	Pcu_Inf	1257	Parietal Lobe	Left	Gray Matter	precuneus
+N4	-18.105	-64.824	35.176	5.026548245743669	precuneus - inferior	Pcu_Inf	2257	Parietal Lobe	Left	White Matter	precuneus
+N5	-21.793	-65.319	35.682	5.026548245743669	superior parietal gyrus - posterior	SPL_Post	1247	Parietal Lobe	Left	Gray Matter	occ
+N6	-25.389	-65.675	36.039	5.026548245743669	angular gyrus - middle	AnG_Mid	1239	Parietal Lobe	Left	Gray Matter	occ
+N7	-28.979	-65.992	36.365	5.026548245743669	angular gyrus - middle	AnG_Mid	2239	Parietal Lobe	Left	White Matter	occ
+N8	-32.512	-66.408	36.771	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	occ
+N9	-36.033	-66.905	37.238	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	parietal
+N10	-39.519	-67.449	37.678	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	parietal
+N11	-42.968	-68.005	38.084	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	parietal
+N12	-46.401	-68.57	38.458	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	parietal
+N13	-49.879	-69.175	38.891	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	parietal
+N14	-53.452	-69.894	39.418	5.026548245743669	Background	BKG	0	Background	n/a	n/a	parietal
+O1	-37.802	-33.622	34.952	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	2231	Parietal Lobe	Left	White Matter	parietal
+O2	-41.318	-33.261	34.853	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	2231	Parietal Lobe	Left	White Matter	parietal
+O3	-44.791	-32.782	34.921	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	1231	Parietal Lobe	Left	Gray Matter	parietal
+O4	-48.203	-32.239	35.083	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	1231	Parietal Lobe	Left	Gray Matter	parietal
+O5	-51.59	-31.717	35.181	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	2231	Parietal Lobe	Left	White Matter	parietal
+O6	-54.997	-31.185	35.247	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	2231	Parietal Lobe	Left	White Matter	parietal
+O7	-58.421	-30.589	35.347	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	1231	Parietal Lobe	Left	Gray Matter	parietal
+O8	-61.809	-29.963	35.422	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	1231	Parietal Lobe	Left	Gray Matter	parietal
+O9	-65.179	-29.303	35.487	5.026548245743669	supramarginal gyrus - anterior	SMG_Ant	1231	Parietal Lobe	Left	Gray Matter	parietal
+O10	-68.617	-28.622	35.619	5.026548245743669	Background	BKG	0	Background	n/a	n/a	parietal
+W1	-4.314	-49.877	23.888	5.026548245743669	cingulate gyrus - posterior	CgG_Post	1191	Frontal Lobe	Left	Gray Matter	cing
+W2	-7.811	-51.302	23.468	5.026548245743669	cingulate gyrus - posterior	CgG_Post	1191	Frontal Lobe	Left	Gray Matter	precuneus
+W3	-11.25	-52.77	23.066	5.026548245743669	precuneus - inferior	Pcu_Inf	2257	Parietal Lobe	Left	White Matter	precuneus
+W4	-14.604	-54.286	22.678	5.026548245743669	precuneus - inferior	Pcu_Inf	2257	Parietal Lobe	Left	White Matter	precuneus
+W5	-17.964	-55.697	22.333	5.026548245743669	precuneus - inferior	Pcu_Inf	1257	Parietal Lobe	Left	Gray Matter	occ
+W6	-21.403	-56.899	22.117	5.026548245743669	precuneus - inferior	Pcu_Inf	1257	Parietal Lobe	Left	Gray Matter	occ
+W7	-25.043	-57.923	21.977	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	occ
+W8	-28.767	-58.896	21.768	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	occ
+W9	-32.516	-59.866	21.526	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	occ
+W10	-36.131	-60.859	21.268	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	parietal
+W11	-39.557	-61.909	21.016	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	parietal
+W12	-42.892	-63.017	20.775	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	ltc
+W13	-46.191	-64.182	20.56	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	ltc
+W14	-49.498	-65.384	20.407	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	ltc
+W15	-52.815	-66.61	20.329	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	ltc
+W16	-56.144	-67.873	20.283	5.026548245743669	angular gyrus - anterior	AnG_Ant	1237	Parietal Lobe	Left	Gray Matter	ltc
+X1	-36.729	-39.278	34.7	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+X2	-36.59	-38.874	38.829	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+X3	-36.446	-38.354	42.957	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+X4	-36.269	-37.725	47.07	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	parietal
+X5	-36.07	-37.052	51.157	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	somato
+X6	-35.867	-36.379	55.217	5.026548245743669	postcentral gyrus - superior	PoG_Sup	2225	Parietal Lobe	Left	White Matter	somato
+X7	-35.682	-35.77	59.286	5.026548245743669	postcentral gyrus - superior	PoG_Sup	2225	Parietal Lobe	Left	White Matter	somato
+X8	-35.506	-35.182	63.353	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	somato
+X9	-35.345	-34.574	67.418	5.026548245743669	postcentral gyrus - superior	PoG_Sup	1225	Parietal Lobe	Left	Gray Matter	somato
+X10	-35.199	-33.944	71.449	5.026548245743669	Background	BKG	0	Background	n/a	n/a	somato
+Rs1	-28.08	-43.802	41.446	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+Rs2	-31.491	-44.138	42.218	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+Rs3	-34.887	-44.438	43.045	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	1233	Parietal Lobe	Left	Gray Matter	parietal
+Rs4	-38.302	-44.752	43.885	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	2233	Parietal Lobe	Left	White Matter	parietal
+Rs5	-41.727	-45.097	44.712	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	2233	Parietal Lobe	Left	White Matter	parietal
+Rs6	-45.133	-45.412	45.526	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	2233	Parietal Lobe	Left	White Matter	parietal
+Rs7	-48.494	-45.633	46.329	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	1233	Parietal Lobe	Left	Gray Matter	parietal
+Rs8	-51.775	-45.741	47.111	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	2233	Parietal Lobe	Left	White Matter	parietal
+Rs9	-55.067	-45.827	47.916	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	2233	Parietal Lobe	Left	White Matter	parietal
+Rs10	-58.366	-45.926	48.759	5.026548245743669	Background	BKG	0	Background	n/a	n/a	parietal
+R1	-25.034	-42.185	35.846	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	parietal
+R2	-24.886	-43.41	39.329	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+R3	-24.725	-44.576	42.896	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+R4	-24.514	-45.656	46.53	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+R5	-24.276	-46.69	50.212	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+R6	-24.017	-47.734	53.909	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	somato
+R7	-23.81	-48.866	57.546	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	somato
+R8	-23.663	-50.075	61.096	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+R9	-23.56	-51.319	64.572	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+R10	-23.476	-52.561	68.007	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	2245	Parietal Lobe	Left	White Matter	parietal
+R11	-23.433	-53.799	71.586	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+R12	-23.456	-55.031	75.373	5.026548245743669	Background	BKG	0	Background	n/a	n/a	parietal
+M1	-3.866	-40.769	43.82	5.026548245743669	precuneus - superior	Pcu_Sup	1255	Parietal Lobe	Left	Gray Matter	cing
+M2	-7.4	-41.338	44.559	5.026548245743669	precuneus - superior	Pcu_Sup	1255	Parietal Lobe	Left	Gray Matter	cing
+M3	-10.943	-41.88	45.401	5.026548245743669	precuneus - superior	Pcu_Sup	1255	Parietal Lobe	Left	Gray Matter	precuneus
+M4	-14.473	-42.294	46.448	5.026548245743669	precuneus - superior	Pcu_Sup	1255	Parietal Lobe	Left	Gray Matter	precuneus
+M5	-18.05	-42.683	47.599	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	cing
+M6	-21.637	-43.111	48.721	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	somato
+M7	-25.114	-43.556	49.68	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+M8	-28.494	-43.99	50.565	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+M9	-31.865	-44.444	51.479	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1245	Parietal Lobe	Left	Gray Matter	parietal
+M10	-35.238	-44.925	52.433	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	1233	Parietal Lobe	Left	Gray Matter	parietal
+M11	-38.593	-45.418	53.362	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	1233	Parietal Lobe	Left	Gray Matter	parietal
+M12	-41.941	-45.918	54.204	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	1233	Parietal Lobe	Left	Gray Matter	parietal
+M13	-45.292	-46.404	54.927	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	1233	Parietal Lobe	Left	Gray Matter	parietal
+M14	-48.605	-46.81	55.683	5.026548245743669	supramarginal gyrus - posterior	SMG_Post	1233	Parietal Lobe	Left	Gray Matter	parietal
+M15	-51.934	-47.181	56.555	5.026548245743669	Background	BKG	0	Background	n/a	n/a	parietal
+Y1	-1.833	-47.407	37.187	5.026548245743669	precuneus - inferior	Pcu_Inf	1257	Parietal Lobe	Left	Gray Matter	precuneus
+Y2	-3.254	-50.494	38.702	5.026548245743669	precuneus - inferior	Pcu_Inf	1257	Parietal Lobe	Left	Gray Matter	precuneus
+Y3	-4.65	-53.572	40.219	5.026548245743669	precuneus - inferior	Pcu_Inf	1257	Parietal Lobe	Left	Gray Matter	precuneus
+Y4	-6.073	-56.652	41.749	5.026548245743669	precuneus - inferior	Pcu_Inf	2257	Parietal Lobe	Left	White Matter	precuneus
+Y5	-7.4	-59.705	43.312	5.026548245743669	precuneus - superior	Pcu_Sup	2255	Parietal Lobe	Left	White Matter	precuneus
+Y6	-8.727	-62.733	44.904	5.026548245743669	precuneus - superior	Pcu_Sup	1255	Parietal Lobe	Left	Gray Matter	precuneus
+Y7	-10.176	-65.748	46.505	5.026548245743669	superior parietal gyrus - posterior	SPL_Post	2247	Parietal Lobe	Left	White Matter	precuneus
+Y8	-11.659	-68.742	48.156	5.026548245743669	superior parietal gyrus - posterior	SPL_Post	1247	Parietal Lobe	Left	Gray Matter	precuneus
+Y9	-13.18	-71.724	49.865	5.026548245743669	superior parietal gyrus - posterior	SPL_Post	1247	Parietal Lobe	Left	Gray Matter	parietal
+Y10	-14.744	-74.736	51.62	5.026548245743669	superior parietal gyrus - posterior	SPL_Post	1247	Parietal Lobe	Left	Gray Matter	parietal
+Y11	-16.319	-77.78	53.429	5.026548245743669	superior parietal gyrus - posterior	SPL_Post	1247	Parietal Lobe	Left	Gray Matter	parietal
+Y12	-17.904	-80.862	55.299	5.026548245743669	Background	BKG	0	Background	n/a	n/a	parietal
+C1	-5.213	-73.466	18.469	5.026548245743669	cuneus - anterior	Cun_Ant	2459	Occipital Lobe	Left	White Matter	occ
+C2	-7.341	-76.431	18.605	5.026548245743669	cuneus - posterior	Cun_Post	2461	Occipital Lobe	Left	White Matter	occ
+C3	-9.427	-79.424	18.75	5.026548245743669	cuneus - anterior	Cun_Ant	2459	Occipital Lobe	Left	White Matter	occ
+C4	-11.444	-82.404	18.882	5.026548245743669	superior occipital gyrus - superior	SOG_Sup	2425	Occipital Lobe	Left	White Matter	occ
+C5	-13.385	-85.316	18.951	5.026548245743669	superior occipital gyrus - superior	SOG_Sup	1425	Occipital Lobe	Left	Gray Matter	occ
+C6	-15.252	-88.085	18.884	5.026548245743669	superior occipital gyrus - superior	SOG_Sup	1425	Occipital Lobe	Left	Gray Matter	occ
+C7	-17.125	-90.817	18.824	5.026548245743669	cuneus - posterior	Cun_Post	2461	Occipital Lobe	Left	White Matter	occ
+C8	-19.061	-93.586	18.879	5.026548245743669	superior occipital gyrus - superior	SOG_Sup	2425	Occipital Lobe	Left	White Matter	occ
+C9	-21.04	-96.412	19.017	5.026548245743669	superior occipital gyrus - superior	SOG_Sup	2425	Occipital Lobe	Left	White Matter	occ
+C10	-23.101	-99.363	19.287	5.026548245743669	Background	BKG	0	Background	n/a	n/a	occ
+Z1	-39.473	3.426	-4.215	5.026548245743669	insula - anterior	Ins_Ant	1503	Insula	Left	Gray Matter	insula
+Z2	-40.74	6.194	-1.613	5.026548245743669	insula - anterior	Ins_Ant	1503	Insula	Left	Gray Matter	insula
+Z3	-41.959	8.97	1.044	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	insula
+Z4	-43.217	11.758	3.564	5.026548245743669	pars opercularis - inferior	OplFG_Inf	2127	Frontal Lobe	Left	White Matter	ifg
+Z5	-44.535	14.549	5.901	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	ifg
+Z6	-45.877	17.277	8.278	5.026548245743669	pars opercularis - superior	OplFG_Ant	1125	Frontal Lobe	Left	Gray Matter	ifg
+Z7	-47.158	19.983	10.655	5.026548245743669	pars opercularis - superior	OplFG_Ant	2125	Frontal Lobe	Left	White Matter	ifg
+Z8	-48.427	22.693	12.935	5.026548245743669	pars opercularis - superior	OplFG_Ant	2125	Frontal Lobe	Left	White Matter	ifg
+Z9	-49.7	25.459	15.204	5.026548245743669	pars triangularis - posterior	TrIFG_Post	2135	Frontal Lobe	Left	White Matter	ifg
+Z10	-50.97	28.25	17.498	5.026548245743669	pars triangularis - posterior	TrIFG_Post	2135	Frontal Lobe	Left	White Matter	ifg
+Z11	-52.198	31.023	19.817	5.026548245743669	pars triangularis - posterior	TrIFG_Post	2135	Frontal Lobe	Left	White Matter	ifg
+Z12	-53.455	33.777	22.166	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ifg
+T1	-38.649	-5.505	-4.375	5.026548245743669	insula - posterior	Ins_Post	1505	Insula	Left	Gray Matter	insula
+T2	-41.867	-7.343	-3.944	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	insula
+T3	-45.017	-9.147	-3.513	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	stg
+T4	-48.013	-10.839	-2.966	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	stg
+T5	-50.962	-12.478	-2.402	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	stg
+T6	-53.92	-14.098	-1.841	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	stg
+T7	-56.941	-15.705	-1.372	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	ltc
+T8	-60.03	-17.299	-1.065	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	ltc
+T9	-63.179	-18.86	-0.787	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	ltc
+T10	-66.33	-20.386	-0.447	5.026548245743669	superior temporal gyrus - middle	STG_Mid	1327	Temporal Lobe	Left	Gray Matter	ltc
+T11	-69.527	-21.854	-0.116	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+T12	-72.738	-23.282	0.174	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+H1	-28.359	-29.198	-10.069	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
+H2	-32.045	-29.676	-9.976	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
+H3	-35.683	-30.095	-9.854	5.026548245743669	lateral ventricle	LV	721	Subcortical	Left	Unknown	hippocampus
+H4	-39.365	-30.552	-9.826	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+H5	-42.97	-31.023	-9.901	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+H6	-46.512	-31.475	-10.021	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+H7	-49.99	-31.927	-10.27	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+H8	-53.528	-32.301	-10.493	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+H9	-57.109	-32.607	-10.68	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+H10	-60.676	-32.882	-10.895	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+H11	-64.245	-33.129	-11.168	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+H12	-67.786	-33.309	-11.44	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	1339	Temporal Lobe	Left	Gray Matter	ltc
+Rr1	8.971	-33.969	35.594	5.026548245743669	cingulate gyrus - posterior	CgG_Post	1190	Frontal Lobe	Right	Gray Matter	cing
+Rr2	11.41	-35.283	38.449	5.026548245743669	cingulate gyrus - posterior	CgG_Post	2190	Frontal Lobe	Right	White Matter	cing
+Rr3	13.853	-36.641	41.309	5.026548245743669	precuneus - superior	Pcu_Sup	1254	Parietal Lobe	Right	Gray Matter	cing
+Rr4	16.268	-38.06	44.13	5.026548245743669	precuneus - superior	Pcu_Sup	2254	Parietal Lobe	Right	White Matter	cing
+Rr5	18.572	-39.425	47.02	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	precuneus
+Rr6	20.696	-40.741	49.928	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	2244	Parietal Lobe	Right	White Matter	motor
+Rr7	22.725	-42.058	52.782	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1244	Parietal Lobe	Right	Gray Matter	somato
+Rr8	24.661	-43.474	55.496	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1244	Parietal Lobe	Right	Gray Matter	somato
+Rr9	26.591	-44.996	58.098	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1244	Parietal Lobe	Right	Gray Matter	somato
+Rr10	28.554	-46.633	60.59	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1244	Parietal Lobe	Right	Gray Matter	somato
+Rr11	30.558	-48.337	62.986	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	2244	Parietal Lobe	Right	White Matter	somato
+Rr12	32.645	-50.063	65.404	5.026548245743669	superior parietal gyrus - anterior	SPL_Ant	1244	Parietal Lobe	Right	Gray Matter	parietal

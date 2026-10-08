@@ -1,0 +1,15 @@
+MNI_template/
+Tutorial/
+coords/
+code/
+base_environment.yml
+base_requirements.txt
+mlab_vis_environment.md
+mlab_vis_environment.yml
+mlab_vis_requirements.txt
+coords/**
+Tutorial/**
+/coords/
+/Tutorial/
+coords
+Tutorial

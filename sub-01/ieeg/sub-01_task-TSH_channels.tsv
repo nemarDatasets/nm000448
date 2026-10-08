@@ -1,0 +1,277 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+A1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+A2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+A3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+A4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+A5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+A6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+A7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+A8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+A9	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+A10	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+A11	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+A12	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H5	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+H7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+H8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+H9	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+H10	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H11	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H12	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+H13	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+H14	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+J1	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+J3	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J4	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J9	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J10	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+J11	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+J12	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+V1	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+V2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+V3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+V4	SEEG	uV	n/a	n/a	2048.0	bad	bad_psd
+V5	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+V6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+V7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+V8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+T1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+T2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+T3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+T4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+T5	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+T6	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+T7	SEEG	uV	n/a	n/a	2048.0	bad	bad_psd
+T8	SEEG	uV	n/a	n/a	2048.0	bad	bad_psd
+T9	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+T10	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C57	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C58	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C59	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C60	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C61	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C62	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C63	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C64	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+F1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F5	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F6	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+F8	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F9	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F10	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F11	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F12	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+F13	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+F14	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+L1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+L2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+L3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+L4	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L9	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L10	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L11	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L12	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+L13	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+L14	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+L15	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+L16	SEEG	uV	n/a	n/a	2048.0	bad	n/a
+O1	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+O2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+O6	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+O8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+O9	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O10	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+O11	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O12	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O13	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+O14	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+O15	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+O16	SEEG	uV	n/a	n/a	2048.0	bad	n/a
+I1	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+I2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+I3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+I4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+I5	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+I6	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+I7	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+I8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+C1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+C6	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C7	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C8	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+C9	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+C10	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+S1	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+S2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+S3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+S4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+S5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+S6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+S7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+S8	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+S9	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+S10	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+G2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+G3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+G4	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G9	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G10	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G11	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+G12	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+G13	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+G14	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+G15	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P1	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+P2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P4	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P5	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+P7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+P8	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P9	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P10	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P11	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+P12	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W1	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+W2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+W3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+W4	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W5	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+W6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W9	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W10	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W11	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+W12	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+RH1	SEEG	uV	n/a	n/a	2048.0	bad	bad_psd
+RH2	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+RH3	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+RH4	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+RH5	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+RH6	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+RH7	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+RH8	SEEG	uV	n/a	n/a	2048.0	good	White Matter
+RH9	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+RH10	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+RH11	SEEG	uV	n/a	n/a	2048.0	good	Gray Matter
+RH12	SEEG	uV	n/a	n/a	2048.0	bad	n/a
+EKG	ECG	uV	n/a	n/a	2048.0	bad	n/a
+C191	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C192	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C193	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C194	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C195	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C196	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C197	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C198	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C199	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C200	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C201	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C202	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C203	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C204	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C205	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C206	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C207	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C208	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C209	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C210	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C211	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C212	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C213	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C214	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C215	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C216	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C217	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C218	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C219	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C220	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C221	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C222	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C223	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C224	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C225	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C226	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C227	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C228	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C229	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C230	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C231	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C232	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C233	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C234	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C235	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C236	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C237	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C238	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C239	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C240	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C241	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C242	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C243	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C244	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C245	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C246	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C247	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C248	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C249	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C250	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C251	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C252	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C253	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C254	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C255	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+C256	SEEG	uV	n/a	n/a	2048.0	bad	no localization
+DC1	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC2	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC3	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC4	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC5	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC6	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC7	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC8	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC9	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC10	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC11	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC12	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC13	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC14	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC15	MISC	uV	n/a	n/a	2048.0	bad	n/a
+DC16	MISC	uV	n/a	n/a	2048.0	bad	n/a
+TRIG	MISC	uV	n/a	n/a	2048.0	bad	n/a
+OSAT	MISC	%	n/a	n/a	2048.0	bad	n/a
+PR	MISC	bpm	n/a	n/a	2048.0	bad	n/a
+Pleth	MISC	uV	n/a	n/a	2048.0	bad	n/a

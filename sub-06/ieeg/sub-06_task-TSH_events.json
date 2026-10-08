@@ -1,0 +1,13 @@
+{
+    "onset": {
+        "Description": "Event onset time.",
+        "Units": "seconds"
+    },
+    "duration": {
+        "Description": "Event duration.",
+        "Units": "seconds"
+    },
+    "trial_type": {
+        "Description": "Block index."
+    }
+}

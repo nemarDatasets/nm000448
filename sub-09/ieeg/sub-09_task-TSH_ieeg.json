@@ -1,0 +1,17 @@
+{
+  "TaskName": "TSH",
+  "TaskDescription": "Passive listening to a around 80 minute audio stimulus.",
+  "Instructions": "Listen to the story",
+  "InstitutionName": "Zhejiang University",
+  "InstitutionalDepartmentName": "The First Affiliated Hospital, Zhejiang University School of Medicine",
+  "InstitutionAddress": "No. 79, Qingchun Road, Hangzhou, Zhejiang Province",
+  "Manufacturer": "Natus",
+  "ManufacturersModelName": "Quantum SEEG",
+  "ElectrodeManufacturer": "Sinovation",
+  "PowerLineFrequency": 50,
+  "RecordingType": "continuous",
+  "SoftwareFilters": "n/a",
+  "SamplingFrequency": 2048.0,
+  "RecordingDuration": 5054.21826171875,
+  "iEEGReference": "n/a"
+}

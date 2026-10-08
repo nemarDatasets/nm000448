@@ -1,0 +1,42 @@
+{
+  "name": {
+    "Description": "Contact name (matches channels.tsv)."
+  },
+  "x": {
+    "Description": "x coordinate, MNI152Lin (deposit x_MNI).",
+    "Units": "mm"
+  },
+  "y": {
+    "Description": "y coordinate, MNI152Lin (deposit y_MNI).",
+    "Units": "mm"
+  },
+  "z": {
+    "Description": "z coordinate, MNI152Lin (deposit z_MNI).",
+    "Units": "mm"
+  },
+  "size": {
+    "Description": "Contact surface area as written by the deposit conversion script (code/preprocess/1_edf_to_bids.py, ELEC_SURF_AREA).",
+    "Units": "mm^2"
+  },
+  "anat_label": {
+    "Description": "Per-contact anatomical label from the deposit file coords/sub-XX.tsv, column \"Region\". The deposit does not name the label atlas."
+  },
+  "anat_label_abbreviation": {
+    "Description": "Deposit coords/sub-XX.tsv column \"Abbreviation\"."
+  },
+  "atlas_id": {
+    "Description": "Deposit coords/sub-XX.tsv column \"Atlas_ID\"."
+  },
+  "lobe_group": {
+    "Description": "Deposit coords/sub-XX.tsv column \"Lobe_Group\"."
+  },
+  "anat_hemisphere": {
+    "Description": "Deposit coords/sub-XX.tsv column \"Hemisphere\" (values as in the deposit)."
+  },
+  "tissue_type": {
+    "Description": "Deposit coords/sub-XX.tsv column \"Tissue Type\"."
+  },
+  "atlas_label_AAL3_coarse": {
+    "Description": "Added by the NEMAR redistribution: coarse region of the AAL3 atlas label at the contact's MNI coordinate (lookup by the atlas-enrichment lane, report/ieeg-atlas/build/coord_regions.py), mapped to coarse region names. Not part of the deposit."
+  }
+}

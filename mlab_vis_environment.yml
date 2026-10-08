@@ -1,0 +1,24 @@
+# This file creates the Mayavi / mlab 3D brain-rendering environment.
+# It is intended for scripts that require mayavi.mlab, such as
+# code/technical validation/*_coords*.py.
+#
+# Important limitation:
+#   Mayavi, VTK, and PyQt5 require a graphical backend.
+#   This environment usually needs a local desktop, remote desktop, X11 forwarding,
+#   or an available virtual display service.
+#   A headless server or plain SSH terminal may not run rendering scripts directly.
+#
+# Usage:
+#   conda env create -f mlab_vis_environment.yml
+#   conda activate TSH-mlab-vis
+name: TSH-mlab-vis
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11.9
+  - pip
+  - pip:
+      - -r mlab_vis_requirements.txt

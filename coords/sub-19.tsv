@@ -1,0 +1,113 @@
+Channel	x_MNI	y_MNI	z_MNI	x_SCS	y_SCS	z_SCS	x_World	y_World	z_World	Atlas_ID	Lobe_Group	Region	Abbreviation	Hemisphere	Tissue Type
+F1m1	3.309	13.425	27.886	41.867	-1.094	57.867	1.0	-1.0	51.0	1188	Frontal Lobe	cingulate gyrus - middle	CgG_Mid	Right	Gray Matter
+F1m2	5.214	15.277	30.671	43.446	-2.779	60.498	2.836	0.352	53.655	1188	Frontal Lobe	cingulate gyrus - middle	CgG_Mid	Right	Gray Matter
+F1m3	6.954	17.225	33.661	45.025	-4.463	63.129	4.672	1.704	56.311	1188	Frontal Lobe	cingulate gyrus - middle	CgG_Mid	Right	Gray Matter
+F1m4	8.638	19.222	36.759	46.603	-6.147	65.76	6.508	3.057	58.966	1108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	Gray Matter
+F1m5	10.42	21.283	39.934	48.182	-7.831	68.39	8.344	4.409	61.621	1108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	Gray Matter
+F1m6	12.232	23.416	43.189	49.761	-9.515	71.021	10.18	5.761	64.276	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1m7	13.939	25.565	46.491	51.339	-11.2	73.652	12.016	7.113	66.932	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1m8	15.866	27.744	49.89	52.918	-12.884	76.283	13.852	8.465	69.587	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F1m9	17.765	29.902	53.306	54.497	-14.568	78.914	15.688	9.817	72.242	0	Background	Background	BKG		
+F1m10	19.554	31.986	56.629	56.075	-16.252	81.545	17.524	11.17	74.898	0	Background	Background	BKG		
+F1p1	15.575	0.518	49.292	29.003	-11.46	74.628	16.618	-14.316	62.515	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1p2	16.449	1.126	53.111	29.399	-12.35	77.99	18.051	-14.418	65.707	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1p3	17.385	1.763	56.954	29.795	-13.24	81.351	19.484	-14.519	68.899	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1p4	18.266	2.386	60.766	30.191	-14.13	84.713	20.916	-14.621	72.09	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1p5	19.138	3.003	64.557	30.587	-15.02	88.075	22.349	-14.722	75.282	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1p6	20.021	3.634	68.406	30.983	-15.91	91.437	23.781	-14.824	78.474	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F1p7	20.941	4.322	72.446	31.379	-16.8	94.798	25.214	-14.925	81.666	1108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	Gray Matter
+F1p8	21.926	5.087	76.697	31.775	-17.69	98.16	26.646	-15.027	84.858	0	Background	Background	BKG		
+F1p9	22.945	5.83	80.925	32.171	-18.58	101.522	28.079	-15.128	88.049	0	Background	Background	BKG		
+F1p10	23.92	6.473	84.949	32.567	-19.471	104.883	29.511	-15.23	91.241	0	Background	Background	BKG		
+F2m1	13.481	33.76	32.586	59.663	-11.227	62.251	8.291	17.356	57.961	2108	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Right	White Matter
+F2m2	15.289	36.384	35.145	61.824	-13.093	64.276	10.076	19.427	60.147	2106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	White Matter
+F2m3	17.214	39.071	37.709	63.984	-14.959	66.3	11.862	21.497	62.332	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F2m4	19.246	41.797	40.302	66.145	-16.825	68.325	13.647	23.567	64.517	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F2m5	21.305	44.542	42.889	68.306	-18.691	70.35	15.433	25.637	66.703	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F2m6	23.368	47.264	45.357	70.467	-20.556	72.375	17.218	27.708	68.888	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F2m7	25.443	50.009	47.802	72.627	-22.422	74.4	19.004	29.778	71.074	0	Background	Background	BKG		
+F2m8	27.533	52.794	50.278	74.788	-24.288	76.424	20.789	31.848	73.259	0	Background	Background	BKG		
+F2m9	29.578	55.534	52.709	76.949	-26.154	78.449	22.575	33.919	75.444	0	Background	Background	BKG		
+F2m10	31.583	58.224	55.106	79.11	-28.02	80.474	24.361	35.989	77.63	0	Background	Background	BKG		
+F2a1	11.571	46.022	18.304	70.755	-9.322	49.878	2.0	30.0	49.0	2106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	White Matter
+F2a2	12.581	48.939	20.42	73.416	-10.681	51.7	3.165	32.475	51.184	2106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	White Matter
+F2a3	13.693	51.873	22.553	76.078	-12.04	53.521	4.329	34.95	53.367	2106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	White Matter
+F2a4	14.987	54.906	24.739	78.74	-13.399	55.343	5.494	37.425	55.551	2106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	White Matter
+F2a5	16.431	58.07	27.007	81.402	-14.758	57.165	6.659	39.9	57.735	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F2a6	17.813	61.184	29.206	84.063	-16.117	58.987	7.823	42.374	59.919	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F2a7	19.168	64.301	31.372	86.725	-17.476	60.808	8.988	44.849	62.102	0	Background	Background	BKG		
+F2a8	20.546	67.461	33.485	89.387	-18.835	62.63	10.153	47.324	64.286	0	Background	Background	BKG		
+F2a9	21.942	70.669	35.527	92.049	-20.194	64.451	11.317	49.799	66.47	0	Background	Background	BKG		
+F2a10	23.33	73.889	37.508	94.71	-21.553	66.273	12.482	52.274	68.653	0	Background	Background	BKG		
+F2p1	35.223	27.501	29.861	52.905	-29.933	59.439	27.028	15.689	50.915	2114	Frontal Lobe	middle frontal gyrus - posterior	MFG_Post	Right	White Matter
+F2p2	37.348	28.439	33.498	53.312	-32.005	62.23	29.486	15.98	53.39	2114	Frontal Lobe	middle frontal gyrus - posterior	MFG_Post	Right	White Matter
+F2p3	39.471	29.375	37.082	53.72	-34.076	65.022	31.944	16.27	55.864	1114	Frontal Lobe	middle frontal gyrus - posterior	MFG_Post	Right	Gray Matter
+F2p4	41.604	30.259	40.588	54.128	-36.147	67.814	34.403	16.561	58.338	1114	Frontal Lobe	middle frontal gyrus - posterior	MFG_Post	Right	Gray Matter
+F2p5	43.798	31.129	44.08	54.535	-38.219	70.605	36.861	16.851	60.813	1114	Frontal Lobe	middle frontal gyrus - posterior	MFG_Post	Right	Gray Matter
+F2p6	46.031	31.987	47.552	54.943	-40.29	73.397	39.319	17.142	63.287	0	Background	Background	BKG		
+F2p7	48.297	32.817	50.997	55.35	-42.362	76.188	41.777	17.432	65.761	0	Background	Background	BKG		
+F2p8	50.671	33.67	54.486	55.758	-44.433	78.98	44.236	17.723	68.235	0	Background	Background	BKG		
+F3a1	18.521	40.254	22.204	65.366	-15.202	53.297	9.329	25.495	50.14	2106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	White Matter
+F3a2	21.414	42.788	23.258	67.46	-17.9	54.063	11.685	27.944	50.979	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F3a3	24.235	45.363	24.31	69.555	-20.598	54.829	14.041	30.392	51.818	1106	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Right	Gray Matter
+F3a4	26.98	47.972	25.342	71.649	-23.295	55.594	16.397	32.84	52.657	1112	Frontal Lobe	middle frontal gyrus - anterior	MFG_Ant	Right	Gray Matter
+F3a5	29.716	50.58	26.354	73.744	-25.993	56.36	18.753	35.289	53.496	2112	Frontal Lobe	middle frontal gyrus - anterior	MFG_Ant	Right	White Matter
+F3a6	32.47	53.185	27.332	75.838	-28.69	57.126	21.109	37.737	54.335	1112	Frontal Lobe	middle frontal gyrus - anterior	MFG_Ant	Right	Gray Matter
+F3a7	35.273	55.811	28.285	77.933	-31.388	57.892	23.465	40.186	55.174	1112	Frontal Lobe	middle frontal gyrus - anterior	MFG_Ant	Right	Gray Matter
+F3a8	38.075	58.43	29.157	80.027	-34.085	58.658	25.822	42.634	56.013	0	Background	Background	BKG		
+F3a9	40.888	61.088	29.976	82.122	-36.783	59.424	28.178	45.083	56.852	0	Background	Background	BKG		
+F3a10	43.779	63.839	30.844	84.216	-39.48	60.189	30.534	47.531	57.691	0	Background	Background	BKG		
+Cm1	18.651	-14.884	39.71	15.397	-13.183	65.229	19.0	-25.0	50.0	2000	Global White Matter	White matter (cerebrum)	WM	Right	White Matter
+Cm2	21.257	-13.377	41.874	16.668	-15.586	67.434	21.503	-23.694	52.068	2000	Global White Matter	White matter (cerebrum)	WM	Right	White Matter
+Cm3	23.825	-11.977	44.134	17.939	-17.989	69.639	24.007	-22.388	54.136	2000	Global White Matter	White matter (cerebrum)	WM	Right	White Matter
+Cm4	26.389	-10.577	46.49	19.209	-20.391	71.844	26.51	-21.082	56.204	2146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	White Matter
+Cm5	28.914	-8.893	49.051	20.48	-22.794	74.05	29.014	-19.775	58.272	2146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	White Matter
+Cm6	31.372	-6.991	51.719	21.751	-25.197	76.255	31.517	-18.469	60.34	2146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	White Matter
+Cm7	33.805	-5.054	54.418	23.021	-27.599	78.46	34.021	-17.163	62.408	2146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	White Matter
+Cm8	36.181	-3.069	57.178	24.292	-30.002	80.665	36.524	-15.857	64.476	2146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	White Matter
+Cm9	38.552	-1.14	59.994	25.562	-32.405	82.87	39.028	-14.551	66.544	2146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	White Matter
+Cm10	40.964	0.697	62.815	26.833	-34.808	85.075	41.531	-13.245	68.612	0	Background	Background	BKG		
+Cm11	43.41	2.437	65.479	28.104	-37.21	87.28	44.034	-11.939	70.68	0	Background	Background	BKG		
+Cm12	45.956	4.154	68.109	29.374	-39.613	89.485	46.538	-10.632	72.749	0	Background	Background	BKG		
+CF1	13.035	-25.144	66.533	5.486	-8.809	87.849	21.0	-40.0	70.0	1146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	Gray Matter
+CF2	15.269	-27.518	68.837	3.043	-10.704	89.489	23.597	-42.234	70.717	1146	Frontal Lobe	precentral gyrus - superior	PrG_Inf1	Right	Gray Matter
+CF3	17.449	-29.915	71.146	0.6	-12.598	91.13	26.194	-44.469	71.433	1224	Parietal Lobe	postcentral gyrus - superior	PoG_Sup	Right	Gray Matter
+CF4	19.615	-32.293	73.495	-1.844	-14.492	92.771	28.791	-46.703	72.15	2224	Parietal Lobe	postcentral gyrus - superior	PoG_Sup	Right	White Matter
+CF5	21.79	-34.686	75.865	-4.287	-16.386	94.411	31.387	-48.938	72.867	0	Background	Background	BKG		
+CF6	23.964	-37.136	78.178	-6.73	-18.281	96.052	33.984	-51.172	73.583	0	Background	Background	BKG		
+CF7	26.134	-39.607	80.43	-9.174	-20.175	97.693	36.581	-53.407	74.3	0	Background	Background	BKG		
+CF8	28.33	-42.117	82.583	-11.617	-22.069	99.334	39.178	-55.641	75.017	0	Background	Background	BKG		
+CF9	30.527	-44.666	84.578	-14.06	-23.963	100.974	41.775	-57.875	75.733	0	Background	Background	BKG		
+CF10	32.693	-47.221	86.468	-16.504	-25.858	102.615	44.372	-60.11	76.45	0	Background	Background	BKG		
+Hm1	39.4	-6.359	-22.604	23.34	-32.687	12.793	26.187	-2.451	-1.312	2000	Global White Matter	White matter (cerebrum)	WM	Right	White Matter
+Hm2	43.495	-5.515	-21.967	23.717	-36.08	13.568	29.534	-1.485	-0.975	1336	Temporal Lobe	middle temporal gyrus - anterior	MTG_Ant	Right	Gray Matter
+Hm3	47.416	-4.726	-21.414	24.095	-39.472	14.342	32.881	-0.518	-0.638	1326	Temporal Lobe	superior temporal gyrus - middle	STG_Mid	Right	Gray Matter
+Hm4	51.116	-3.986	-20.948	24.473	-42.864	15.117	36.228	0.448	-0.3	1326	Temporal Lobe	superior temporal gyrus - middle	STG_Mid	Right	Gray Matter
+Hm5	54.781	-3.265	-20.524	24.851	-46.256	15.892	39.575	1.415	0.037	1326	Temporal Lobe	superior temporal gyrus - middle	STG_Mid	Right	Gray Matter
+Hm6	58.345	-2.496	-19.917	25.229	-49.649	16.666	42.922	2.381	0.374	1326	Temporal Lobe	superior temporal gyrus - middle	STG_Mid	Right	Gray Matter
+Hm7	61.754	-1.657	-19.081	25.607	-53.041	17.441	46.269	3.348	0.711	0	Background	Background	BKG		
+Hm8	64.788	-0.915	-18.064	25.984	-56.433	18.215	49.616	4.315	1.049	0	Background	Background	BKG		
+Hm9	67.659	-0.244	-17.056	26.362	-59.825	18.99	52.963	5.281	1.386	0	Background	Background	BKG		
+Hm10	70.493	0.373	-16.074	26.74	-63.217	19.765	56.31	6.248	1.723	0	Background	Background	BKG		
+Hm11	73.338	0.947	-15.089	27.118	-66.61	20.539	59.657	7.214	2.06	0	Background	Background	BKG		
+Hm12	76.232	1.487	-14.103	27.496	-70.002	21.314	63.003	8.181	2.398	0	Background	Background	BKG		
+LF1	-11.055	22.886	40.524	51.096	11.915	69.359	-11.034	2.55	66.134	1109	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Left	Gray Matter
+LF2	-12.966	23.763	43.997	51.868	13.647	72.3	-12.279	2.302	69.396	1109	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Left	Gray Matter
+LF3	-15.16	24.66	47.487	52.641	15.379	75.242	-13.524	2.055	72.658	2107	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Left	White Matter
+LF4	-17.402	25.619	51.091	53.414	17.111	78.184	-14.768	1.808	75.92	1109	Frontal Lobe	superior frontal gyrus - posterior	SFG_Post	Left	Gray Matter
+LF5	-19.488	26.648	54.851	54.186	18.843	81.126	-16.013	1.561	79.182	1107	Frontal Lobe	superior frontal gyrus - anterior	SFG_Ant	Left	Gray Matter
+LF6	-21.366	27.689	58.648	54.959	20.575	84.067	-17.257	1.314	82.444	0	Background	Background	BKG		
+LF7	-23.101	28.64	62.334	55.732	22.307	87.009	-18.502	1.066	85.706	0	Background	Background	BKG		
+LF8	-24.833	29.562	65.973	56.504	24.039	89.951	-19.746	0.819	88.968	0	Background	Background	BKG		
+LF9	-26.626	30.522	69.631	57.277	25.771	92.892	-20.991	0.572	92.229	0	Background	Background	BKG		
+LF10	-28.352	31.363	73.127	58.049	27.502	95.834	-22.235	0.325	95.491	0	Background	Background	BKG		
+LHm1	-38.052	-6.599	-25.244	26.418	35.332	10.326	-40.388	-14.316	7.006	2000	Global White Matter	White matter (cerebrum)	WM	Left	White Matter
+LHm2	-41.845	-5.07	-25.435	27.812	38.532	10.582	-43.681	-13.759	8.052	2000	Global White Matter	White matter (cerebrum)	WM	Left	White Matter
+LHm3	-45.638	-3.418	-25.547	29.206	41.732	10.837	-46.974	-13.201	9.098	2337	Temporal Lobe	middle temporal gyrus - anterior	MTG_Ant	Left	White Matter
+LHm4	-49.289	-1.785	-25.665	30.6	44.932	11.093	-50.268	-12.643	10.143	1337	Temporal Lobe	middle temporal gyrus - anterior	MTG_Ant	Left	Gray Matter
+LHm5	-52.865	-0.225	-25.828	31.995	48.132	11.349	-53.561	-12.086	11.189	1337	Temporal Lobe	middle temporal gyrus - anterior	MTG_Ant	Left	Gray Matter
+LHm6	-56.389	1.275	-25.904	33.389	51.333	11.605	-56.854	-11.528	12.235	2337	Temporal Lobe	middle temporal gyrus - anterior	MTG_Ant	Left	White Matter
+LHm7	-59.672	2.64	-25.734	34.783	54.533	11.861	-60.147	-10.97	13.281	0	Background	Background	BKG		
+LHm8	-62.537	3.811	-25.351	36.178	57.733	12.116	-63.441	-10.413	14.327	0	Background	Background	BKG		
+LHm9	-65.337	4.979	-24.934	37.572	60.933	12.372	-66.734	-9.855	15.372	0	Background	Background	BKG		
+LHm10	-68.122	6.173	-24.487	38.966	64.133	12.628	-70.027	-9.297	16.418	0	Background	Background	BKG		

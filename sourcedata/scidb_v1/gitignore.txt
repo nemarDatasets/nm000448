@@ -1,0 +1,15 @@
+*.edf
+*.fif
+*.gz
+*.wav
+*.npz
+!/Tutorial/outputs/trf/*.npz
+*.pkl
+*.pyc
+*.pt
+*.jsonl
+/.vscode/
+/envs/
+/sub-*/
+
+!.gitkeep

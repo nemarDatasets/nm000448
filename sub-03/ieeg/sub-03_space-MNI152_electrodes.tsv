@@ -1,0 +1,193 @@
+name	x	y	z	size	anat_label	anat_label_abbreviation	atlas_id	lobe_group	anat_hemisphere	tissue_type	atlas_label_AAL3_coarse
+A1	-20.991	-7.892	-19.506	5.026548245743669	amygdala	Amg	1391	Temporal Lobe	Left	Gray Matter	hippocampus
+A2	-24.056	-6.87	-20.537	5.026548245743669	amygdala	Amg	1391	Temporal Lobe	Left	Gray Matter	hippocampus
+A3	-27.118	-5.773	-21.52	5.026548245743669	amygdala	Amg	1391	Temporal Lobe	Left	Gray Matter	hippocampus
+A4	-30.219	-4.606	-22.507	5.026548245743669	amygdala	Amg	1391	Temporal Lobe	Left	Gray Matter	amygdala
+A5	-33.322	-3.416	-23.526	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	hippocampus
+A6	-36.337	-2.206	-24.487	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	hippocampus
+A7	-39.331	-0.982	-25.453	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+A8	-42.311	0.238	-26.557	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+A9	-45.302	1.513	-27.724	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1337	Temporal Lobe	Left	Gray Matter	ltc
+A10	-48.225	2.809	-28.852	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1337	Temporal Lobe	Left	Gray Matter	ltc
+A11	-51.115	4.144	-29.965	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1337	Temporal Lobe	Left	Gray Matter	ltc
+A12	-53.963	5.434	-31.023	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1337	Temporal Lobe	Left	Gray Matter	ltc
+A13	-56.842	6.75	-32.024	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1337	Temporal Lobe	Left	Gray Matter	ltc
+A14	-59.817	8.153	-33.056	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+H1	-27.844	-22.194	-19.126	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
+H2	-31.283	-22.159	-18.8	5.026548245743669	hippocampus	HiF	1381	Temporal Lobe	Left	Gray Matter	hippocampus
+H3	-34.739	-22.081	-18.508	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	1355	Temporal Lobe	Left	Gray Matter	hippocampus
+H4	-38.161	-21.988	-18.241	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	1355	Temporal Lobe	Left	Gray Matter	vtc
+H5	-41.561	-21.906	-17.928	5.026548245743669	inferior temporal gyrus - anterior	ITG_Ant	1347	Temporal Lobe	Left	Gray Matter	ltc
+H6	-44.993	-21.732	-17.377	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+H7	-48.417	-21.529	-16.78	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2341	Temporal Lobe	Left	White Matter	ltc
+H8	-51.795	-21.384	-16.251	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2341	Temporal Lobe	Left	White Matter	ltc
+H9	-55.159	-21.292	-15.795	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2341	Temporal Lobe	Left	White Matter	ltc
+H10	-58.517	-21.202	-15.36	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2337	Temporal Lobe	Left	White Matter	ltc
+H11	-61.838	-21.051	-14.847	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+H12	-65.155	-20.811	-14.188	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+H13	-68.443	-20.505	-13.465	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1337	Temporal Lobe	Left	Gray Matter	ltc
+H14	-71.742	-20.165	-12.711	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+H15	-75.132	-19.794	-11.99	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+H16	-78.512	-19.417	-11.289	5.026548245743669	Background	BKG	0	Background	n/a	n/a	n/a
+J1	-28.638	-35.922	-3.571	5.026548245743669	hippocampus	HiF	2381	Temporal Lobe	Left	White Matter	hippocampus
+J2	-32.134	-36.878	-4.152	5.026548245743669	hippocampus	HiF	2381	Temporal Lobe	Left	White Matter	hippocampus
+J3	-35.681	-37.817	-4.671	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	hippocampus
+J4	-39.212	-38.745	-5.162	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	hippocampus
+J5	-42.679	-39.671	-5.553	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+J6	-46.154	-40.556	-5.795	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	ltc
+J7	-49.667	-41.363	-5.904	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2341	Temporal Lobe	Left	White Matter	ltc
+J8	-53.205	-42.125	-5.973	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+J9	-56.763	-42.923	-6.167	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+J10	-60.335	-43.744	-6.421	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	1339	Temporal Lobe	Left	Gray Matter	ltc
+J11	-63.871	-44.564	-6.697	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	1339	Temporal Lobe	Left	Gray Matter	ltc
+J12	-67.342	-45.363	-6.976	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	1339	Temporal Lobe	Left	Gray Matter	ltc
+V1	-33.806	9.504	-13.795	5.026548245743669	insula - anterior	Ins_Ant	1503	Insula	Left	Gray Matter	insula
+V2	-37.228	9.689	-13.187	5.026548245743669	insula - anterior	Ins_Ant	1503	Insula	Left	Gray Matter	insula
+V3	-40.585	9.785	-12.64	5.026548245743669	insula - anterior	Ins_Ant	1503	Insula	Left	Gray Matter	insula
+V4	-43.866	9.783	-12.238	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	insula
+V5	-47.092	9.705	-11.979	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	tpole
+V6	-50.171	9.613	-11.632	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	2325	Temporal Lobe	Left	White Matter	tpole
+V7	-53.217	9.518	-11.222	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	tpole
+V8	-56.28	9.483	-10.726	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	tpole
+V9	-59.302	9.425	-10.221	5.026548245743669	superior temporal gyrus - anterior	STG_Ant	1325	Temporal Lobe	Left	Gray Matter	tpole
+V10	-62.508	9.514	-9.772	5.026548245743669	Background	BKG	0	Background	n/a	n/a	tpole
+T1	-38.326	-13.826	5.993	5.026548245743669	insula - posterior	Ins_Post	1505	Insula	Left	Gray Matter	insula
+T2	-41.548	-13.518	4.848	5.026548245743669	insula - posterior	Ins_Post	1505	Insula	Left	Gray Matter	insula
+T3	-44.754	-13.243	3.701	5.026548245743669	transverse temporal gyrus	Hg	1331	Temporal Lobe	Left	Gray Matter	stg
+T4	-47.923	-12.974	2.505	5.026548245743669	transverse temporal gyrus	Hg	2331	Temporal Lobe	Left	White Matter	stg
+T5	-51.077	-12.674	1.281	5.026548245743669	transverse temporal gyrus	Hg	2331	Temporal Lobe	Left	White Matter	stg
+T6	-54.173	-12.234	0.168	5.026548245743669	transverse temporal gyrus	Hg	2331	Temporal Lobe	Left	White Matter	stg
+T7	-57.232	-11.765	-0.995	5.026548245743669	transverse temporal gyrus	Hg	2331	Temporal Lobe	Left	White Matter	stg
+T8	-60.266	-11.277	-2.213	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	ltc
+T9	-63.295	-10.714	-3.352	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	ltc
+T10	-66.397	-10.041	-4.412	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+W1	-34.787	-20.415	-2.33	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	basal_ganglia
+W2	-38.04	-21.248	-1.374	5.026548245743669	insula - posterior	Ins_Post	1505	Insula	Left	Gray Matter	stg
+W3	-41.306	-22.158	-0.431	5.026548245743669	transverse temporal gyrus	Hg	1331	Temporal Lobe	Left	Gray Matter	stg
+W4	-44.597	-23.115	0.519	5.026548245743669	transverse temporal gyrus	Hg	2331	Temporal Lobe	Left	White Matter	ltc
+W5	-47.861	-23.989	1.475	5.026548245743669	superior temporal gyrus - posterior	STG_Post	2329	Temporal Lobe	Left	White Matter	stg
+W6	-51.142	-24.836	2.324	5.026548245743669	superior temporal gyrus - posterior	STG_Post	2329	Temporal Lobe	Left	White Matter	stg
+W7	-54.435	-25.616	3.266	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	stg
+W8	-57.72	-26.366	4.312	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	stg
+W9	-60.939	-27.041	5.604	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	stg
+W10	-64.118	-27.655	7.018	5.026548245743669	superior temporal gyrus - middle	STG_Mid	2327	Temporal Lobe	Left	White Matter	stg
+W11	-67.344	-28.182	8.492	5.026548245743669	superior temporal gyrus - middle	STG_Mid	1327	Temporal Lobe	Left	Gray Matter	stg
+W12	-70.752	-28.64	9.919	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+E1	-28.301	-24.967	-29.132	5.026548245743669	parahippocampal gyrus	PHG	1373	Temporal Lobe	Left	Gray Matter	vtc
+E2	-31.636	-24.185	-28.989	5.026548245743669	parahippocampal gyrus	PHG	1373	Temporal Lobe	Left	Gray Matter	vtc
+E3	-34.981	-23.359	-28.818	5.026548245743669	parahippocampal gyrus	PHG	2373	Temporal Lobe	Left	White Matter	vtc
+E4	-38.359	-22.536	-28.651	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	2355	Temporal Lobe	Left	White Matter	ltc
+E5	-41.769	-21.764	-28.532	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	1355	Temporal Lobe	Left	Gray Matter	ltc
+E6	-45.162	-21.007	-28.36	5.026548245743669	inferior temporal gyrus - anterior	ITG_Ant	1347	Temporal Lobe	Left	Gray Matter	ltc
+E7	-48.529	-20.232	-28.08	5.026548245743669	inferior temporal gyrus - anterior	ITG_Ant	1347	Temporal Lobe	Left	Gray Matter	ltc
+E8	-51.866	-19.419	-27.691	5.026548245743669	inferior temporal gyrus - anterior	ITG_Ant	2347	Temporal Lobe	Left	White Matter	ltc
+E9	-55.171	-18.58	-27.253	5.026548245743669	inferior temporal gyrus - anterior	ITG_Ant	1347	Temporal Lobe	Left	Gray Matter	ltc
+E10	-58.399	-17.726	-26.806	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1337	Temporal Lobe	Left	Gray Matter	ltc
+E11	-61.606	-16.834	-26.345	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2337	Temporal Lobe	Left	White Matter	ltc
+E12	-64.852	-15.882	-25.849	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2337	Temporal Lobe	Left	White Matter	ltc
+F1	-30.206	-40.991	-20.478	5.026548245743669	fusiform gyrus - posterior	FuG_Post	1357	Temporal Lobe	Left	Gray Matter	vtc
+F2	-33.712	-40.865	-20.139	5.026548245743669	fusiform gyrus - posterior	FuG_Post	2357	Temporal Lobe	Left	White Matter	vtc
+F3	-37.202	-40.724	-19.908	5.026548245743669	fusiform gyrus - posterior	FuG_Post	1357	Temporal Lobe	Left	Gray Matter	vtc
+F4	-40.679	-40.542	-19.549	5.026548245743669	inferior temporal gyrus - middle	ITG_Mid	1349	Temporal Lobe	Left	Gray Matter	vtc
+F5	-44.108	-40.304	-18.923	5.026548245743669	inferior temporal gyrus - middle	ITG_Mid	1349	Temporal Lobe	Left	Gray Matter	ltc
+F6	-47.499	-40.057	-18.159	5.026548245743669	inferior temporal gyrus - middle	ITG_Mid	2349	Temporal Lobe	Left	White Matter	ltc
+F7	-50.86	-39.904	-17.531	5.026548245743669	inferior temporal gyrus - middle	ITG_Mid	1349	Temporal Lobe	Left	Gray Matter	ltc
+F8	-54.257	-39.717	-16.771	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	1339	Temporal Lobe	Left	Gray Matter	ltc
+F9	-57.672	-39.489	-15.949	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	1339	Temporal Lobe	Left	Gray Matter	ltc
+F10	-61.156	-39.23	-15.116	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	2339	Temporal Lobe	Left	White Matter	ltc
+F11	-64.666	-38.948	-14.296	5.026548245743669	middle temporal gyrus - middle	MTG_Mid	1339	Temporal Lobe	Left	Gray Matter	ltc
+F12	-68.165	-38.629	-13.457	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+I1	-38.042	-1.013	-1.082	5.026548245743669	insula - posterior	Ins_Post	1505	Insula	Left	Gray Matter	insula
+I2	-40.811	0.337	1.095	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	insula
+I3	-43.506	1.686	3.309	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	insula
+I4	-46.144	2.989	5.495	5.026548245743669	pars opercularis - inferior	OplFG_Inf	2127	Frontal Lobe	Left	White Matter	motor
+I5	-48.784	4.194	7.561	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	motor
+I6	-51.39	5.342	9.583	5.026548245743669	pars opercularis - inferior	OplFG_Inf	1127	Frontal Lobe	Left	Gray Matter	ifg
+I7	-53.907	6.662	11.601	5.026548245743669	pars opercularis - inferior	OplFG_Inf	2127	Frontal Lobe	Left	White Matter	ifg
+I8	-56.348	8.076	13.655	5.026548245743669	precentral gyrus - inferior	PrG_Mid	1145	Frontal Lobe	Left	Gray Matter	ifg
+I9	-58.82	9.501	15.709	5.026548245743669	precentral gyrus - inferior	PrG_Mid	2145	Frontal Lobe	Left	White Matter	ifg
+I10	-61.501	10.975	17.693	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ifg
+O1	-10.86	19.009	-19.24	5.026548245743669	gyrus rectus	GRe	1159	Frontal Lobe	Left	Gray Matter	ofc
+O2	-14.008	20.393	-18.586	5.026548245743669	middle orbitofrontal gyrus	MOrG	1165	Frontal Lobe	Left	Gray Matter	ofc
+O3	-17.149	21.835	-17.662	5.026548245743669	middle orbitofrontal gyrus	MOrG	1165	Frontal Lobe	Left	Gray Matter	ofc
+O4	-20.275	23.322	-16.701	5.026548245743669	middle orbitofrontal gyrus	MOrG	2165	Frontal Lobe	Left	White Matter	ofc
+O5	-23.384	24.918	-15.902	5.026548245743669	posterior orbitofrontal gyrus	POrG	1169	Frontal Lobe	Left	Gray Matter	ofc
+O6	-26.439	26.534	-15.054	5.026548245743669	posterior orbitofrontal gyrus	POrG	2169	Frontal Lobe	Left	White Matter	ofc
+O7	-29.448	28.291	-14.464	5.026548245743669	posterior orbitofrontal gyrus	POrG	2169	Frontal Lobe	Left	White Matter	ofc
+O8	-32.488	30.028	-14.03	5.026548245743669	posterior orbitofrontal gyrus	POrG	2169	Frontal Lobe	Left	White Matter	ofc
+O9	-35.605	31.676	-13.636	5.026548245743669	lateral orbitofrontal gyrus - posterior	LOrG_Post	2175	Frontal Lobe	Left	White Matter	ofc
+O10	-38.767	33.249	-13.174	5.026548245743669	lateral orbitofrontal gyrus - posterior	LOrG_Post	1175	Frontal Lobe	Left	Gray Matter	ofc
+O11	-41.97	34.702	-12.481	5.026548245743669	pars orbitalis	OrlFG	2137	Frontal Lobe	Left	White Matter	ifg
+O12	-45.152	36.137	-11.726	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ifg
+O13	-48.237	37.562	-10.893	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ifg
+O14	-51.276	39.022	-10.072	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ifg
+M1	-3.543	39.295	7.107	5.026548245743669	cingulate gyrus - anterior	CgG_Ant	1187	Frontal Lobe	Left	Gray Matter	cing
+M2	-6.771	39.616	7.615	5.026548245743669	cingulate gyrus - anterior	CgG_Ant	1187	Frontal Lobe	Left	Gray Matter	cing
+M3	-9.982	39.894	8.133	5.026548245743669	cingulate gyrus - anterior	CgG_Ant	1187	Frontal Lobe	Left	Gray Matter	cing
+M4	-13.237	40.004	8.575	5.026548245743669	cingulate gyrus - anterior	CgG_Ant	1187	Frontal Lobe	Left	Gray Matter	cing
+M5	-16.69	39.936	8.911	5.026548245743669	cingulate gyrus - anterior	CgG_Ant	1187	Frontal Lobe	Left	Gray Matter	cing
+M6	-20.275	39.847	9.254	5.026548245743669	cingulate gyrus - anterior	CgG_Ant	2187	Frontal Lobe	Left	White Matter	pfc
+M7	-23.846	39.85	9.671	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	pfc
+M8	-27.379	39.96	10.147	5.026548245743669	middle frontal gyrus - anterior	MFG_Ant	2113	Frontal Lobe	Left	White Matter	pfc
+M9	-30.866	40.1	10.616	5.026548245743669	middle frontal gyrus - anterior	MFG_Ant	2113	Frontal Lobe	Left	White Matter	ifg
+M10	-34.378	40.215	11.066	5.026548245743669	middle frontal gyrus - anterior	MFG_Ant	2113	Frontal Lobe	Left	White Matter	ifg
+M11	-37.956	40.373	11.534	5.026548245743669	middle frontal gyrus - anterior	MFG_Ant	2113	Frontal Lobe	Left	White Matter	ifg
+M12	-41.525	40.553	12.018	5.026548245743669	middle frontal gyrus - anterior	MFG_Ant	1113	Frontal Lobe	Left	Gray Matter	ifg
+M13	-45.057	40.747	12.499	5.026548245743669	pars triangularis - posterior	TrIFG_Post	1135	Frontal Lobe	Left	Gray Matter	ifg
+M14	-48.516	40.827	12.913	5.026548245743669	pars triangularis - posterior	TrIFG_Post	1135	Frontal Lobe	Left	Gray Matter	ifg
+L1	-8.112	-61.672	-2.796	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1453	Occipital Lobe	Left	Gray Matter	occ
+L2	-11.611	-61.828	-2.491	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1453	Occipital Lobe	Left	Gray Matter	occ
+L3	-15.098	-61.925	-2.176	5.026548245743669	lingual gyrus - anterior	LiG_Ant	1453	Occipital Lobe	Left	Gray Matter	occ
+L4	-18.616	-61.92	-1.641	5.026548245743669	lingual gyrus - anterior	LiG_Ant	2453	Occipital Lobe	Left	White Matter	occ
+L5	-22.14	-61.877	-1.122	5.026548245743669	lingual gyrus - anterior	LiG_Ant	2453	Occipital Lobe	Left	White Matter	occ
+L6	-25.679	-61.865	-0.679	5.026548245743669	lingual gyrus - anterior	LiG_Ant	2453	Occipital Lobe	Left	White Matter	occ
+L7	-29.251	-61.914	-0.187	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	occ
+L8	-32.825	-61.974	0.428	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	vtc
+L9	-36.437	-62.075	1.072	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Left	White Matter	occ
+L10	-39.963	-62.117	1.759	5.026548245743669	inferior occipital gyrus - anterior	IOG_Ant	1445	Occipital Lobe	Left	Gray Matter	occ
+L11	-43.503	-62.233	2.427	5.026548245743669	middle temporal gyrus - ventroposterior	MTG_vPost	2343	Temporal Lobe	Left	White Matter	ltc
+L12	-47.063	-62.353	3.082	5.026548245743669	middle temporal gyrus - ventroposterior	MTG_vPost	2343	Temporal Lobe	Left	White Matter	ltc
+L13	-50.599	-62.396	3.766	5.026548245743669	middle temporal gyrus - ventroposterior	MTG_vPost	1343	Temporal Lobe	Left	Gray Matter	ltc
+L14	-54.095	-62.367	4.493	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	1341	Temporal Lobe	Left	Gray Matter	ltc
+L15	-57.55	-62.301	5.255	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2341	Temporal Lobe	Left	White Matter	ltc
+L16	-61.067	-62.292	6.055	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	1341	Temporal Lobe	Left	Gray Matter	ltc
+RA1	16.33	-2.988	-25.492	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	hippocampus
+RA2	19.499	-2.066	-26.3	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	hippocampus
+RA3	22.657	-1.067	-27.061	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	hippocampus
+RA4	25.815	0.013	-27.767	5.026548245743669	amygdala	Amg	1390	Temporal Lobe	Right	Gray Matter	amygdala
+RA5	28.982	1.151	-28.442	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	amygdala
+RA6	32.166	2.224	-29.186	5.026548245743669	temporal pole	tmp	2310	Temporal Lobe	Right	White Matter	amygdala
+RA7	35.303	3.256	-29.967	5.026548245743669	temporal pole	tmp	2310	Temporal Lobe	Right	White Matter	tpole
+RA8	38.342	4.35	-30.725	5.026548245743669	temporal pole	tmp	2310	Temporal Lobe	Right	White Matter	tpole
+RA9	41.356	5.519	-31.563	5.026548245743669	temporal pole	tmp	2310	Temporal Lobe	Right	White Matter	tpole
+RA10	44.358	6.728	-32.44	5.026548245743669	temporal pole	tmp	1310	Temporal Lobe	Right	Gray Matter	tpole
+RA11	47.317	7.928	-33.279	5.026548245743669	temporal pole	tmp	1310	Temporal Lobe	Right	Gray Matter	tpole
+RA12	50.243	9.164	-34.083	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2336	Temporal Lobe	Right	White Matter	tpole
+RA13	53.16	10.488	-34.852	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1336	Temporal Lobe	Right	Gray Matter	tpole
+RA14	56.144	12.225	-35.834	5.026548245743669	Background	BKG	0	Background	n/a	n/a	tpole
+RH1	29.871	-21.972	-16.467	5.026548245743669	hippocampus	HiF	1380	Temporal Lobe	Right	Gray Matter	hippocampus
+RH2	33.263	-21.502	-16.967	5.026548245743669	parahippocampal gyrus	PHG	1372	Temporal Lobe	Right	Gray Matter	hippocampus
+RH3	36.62	-21.055	-17.501	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	2354	Temporal Lobe	Right	White Matter	hippocampus
+RH4	39.877	-20.615	-18.044	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	1354	Temporal Lobe	Right	Gray Matter	hippocampus
+RH5	43.113	-20.093	-18.42	5.026548245743669	fusiform gyrus - anterior	FuG_Ant	2354	Temporal Lobe	Right	White Matter	ltc
+RH6	46.33	-19.523	-18.764	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	ltc
+RH7	49.519	-18.956	-19.164	5.026548245743669	White matter (cerebrum)	WM	2000	Global White Matter	Right	White Matter	ltc
+RH8	52.695	-18.344	-19.527	5.026548245743669	middle temporal gyrus - dorsoposterior	MTG_dPost	2340	Temporal Lobe	Right	White Matter	ltc
+RH9	55.863	-17.653	-19.775	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2336	Temporal Lobe	Right	White Matter	ltc
+RH10	59.029	-16.921	-19.988	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2336	Temporal Lobe	Right	White Matter	ltc
+RH11	62.199	-16.148	-20.148	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	2336	Temporal Lobe	Right	White Matter	ltc
+RH12	65.338	-15.315	-20.159	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1336	Temporal Lobe	Right	Gray Matter	ltc
+RH13	68.515	-14.436	-20.118	5.026548245743669	middle temporal gyrus - anterior	MTG_Ant	1336	Temporal Lobe	Right	Gray Matter	ltc
+RH14	71.819	-13.528	-20.137	5.026548245743669	Background	BKG	0	Background	n/a	n/a	ltc
+RO1	11.01	25.989	-22.019	5.026548245743669	middle orbitofrontal gyrus	MOrG	1164	Frontal Lobe	Right	Gray Matter	ofc
+RO2	13.807	27.931	-21.037	5.026548245743669	middle orbitofrontal gyrus	MOrG	2164	Frontal Lobe	Right	White Matter	ofc
+RO3	16.573	29.867	-20.073	5.026548245743669	middle orbitofrontal gyrus	MOrG	2164	Frontal Lobe	Right	White Matter	ofc
+RO4	19.314	31.803	-19.103	5.026548245743669	anterior orbitofrontal gyrus	AOrG	2166	Frontal Lobe	Right	White Matter	ofc
+RO5	22.057	33.771	-18.026	5.026548245743669	anterior orbitofrontal gyrus	AOrG	1166	Frontal Lobe	Right	Gray Matter	ofc
+RO6	24.801	35.752	-16.811	5.026548245743669	anterior orbitofrontal gyrus	AOrG	1166	Frontal Lobe	Right	Gray Matter	ofc
+RO7	27.529	37.707	-15.514	5.026548245743669	lateral orbitofrontal gyrus - posterior	LOrG_Post	1174	Frontal Lobe	Right	Gray Matter	ofc
+RO8	30.273	39.626	-14.309	5.026548245743669	lateral orbitofrontal gyrus - posterior	LOrG_Post	1174	Frontal Lobe	Right	Gray Matter	ofc
+RO9	33.021	41.542	-13.206	5.026548245743669	lateral orbitofrontal gyrus - posterior	LOrG_Post	1174	Frontal Lobe	Right	Gray Matter	ofc
+RO10	35.752	43.501	-12.152	5.026548245743669	lateral orbitofrontal gyrus - anterior	LOrG_Ant	1172	Frontal Lobe	Right	Gray Matter	pfc
+RO11	38.48	45.505	-11.119	5.026548245743669	lateral orbitofrontal gyrus - anterior	LOrG_Ant	1172	Frontal Lobe	Right	Gray Matter	pfc
+RO12	41.252	47.532	-10.09	5.026548245743669	lateral orbitofrontal gyrus - anterior	LOrG_Ant	1172	Frontal Lobe	Right	Gray Matter	ifg

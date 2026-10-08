@@ -1,0 +1,9 @@
+{
+  "intended_for_list": [
+    "bids::sub-19/anat/sub-19_T1w.nii.gz",
+    "bids::sub-19/anat/sub-19_CT.nii.gz"
+  ],
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateSystemDescription": "subject native space",
+  "iEEGCoordinateUnits": "n/a"
+}

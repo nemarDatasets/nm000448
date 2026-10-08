@@ -1,0 +1,34 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier."
+  },
+  "age": {
+    "Description": "Age of participant at recording.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex of participant.",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "handedness": {
+    "Description": "Handedness of participant.",
+    "Levels": {
+      "R": "Right-handed",
+      "L>R": "Left-handed preference stronger than right"
+    }
+  },
+  "n_implanted_contacts": {
+    "Description": "Total number of implanted contacts. (deposit column \"Implanted contacts\")",
+    "Units": "count"
+  },
+  "n_contacts_in_coords_table": {
+    "Description": "Number of rows in the deposit file coords/sub-XX.tsv (contact coordinates and labels); 2-14 more per subject than \"Implanted contacts\".",
+    "Units": "count"
+  },
+  "regions_sampled": {
+    "Description": "Coarse brain regions sampled by the contacts, derived by the NEMAR redistribution from the deposit's per-contact Region labels (coords/sub-XX.tsv) with a fixed label-to-region map (parahippocampal gyrus -> mtl_ctx), ordered by contact count; \"Background\" contacts excluded. Semicolon-separated."
+  }
+}

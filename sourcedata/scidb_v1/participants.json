@@ -1,0 +1,27 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier."
+  },
+  "Sex": {
+    "Description": "Biological sex of participant.",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "Age": {
+    "Description": "Age of participant at recording.",
+    "Units": "years"
+  },
+  "Handedness": {
+    "Description": "Handedness of participant.",
+    "Levels": {
+      "R": "Right-handed",
+      "L>R": "Left-handed preference stronger than right"
+    }
+  },
+  "Implanted contacts": {
+    "Description": "Total number of implanted contacts.",
+    "Units": "count"
+  }
+}
