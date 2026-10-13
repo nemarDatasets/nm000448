@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "TSH sEEG dataset: an sEEG dataset of natural Mandarin narrative comprehension",
+  "description": "A stereo-EEG (sEEG) dataset recorded from 19 participants with 2,882 depth electrode contacts while they listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The release includes speech-material features (acoustic, segmentation boundaries, lexical and syntactic properties) alongside the recordings. Event-related response and multivariate temporal response function analyses validate the data. Tutorials for preprocessing and validation are provided, making the dataset a benchmark for natural Mandarin speech comprehension.",
+  "methods_description": "Recordings were collected at The First Affiliated Hospital, Zhejiang University School of Medicine, using a Natus Quantum SEEG system with Sinovation depth electrodes at 2048 Hz. Participants passively listened to the audiobook (task-TSH). Defaced T1w anatomical images and contact coordinates in native and MNI space are provided. Validation used ERP and TRF analyses.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Zhenxiong Jie": {},
     "Jiajie Zou": {},
@@ -12,6 +17,26 @@
     "Max Wolpert": {},
     "Kang Wang": {}
   },
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "natural speech comprehension"
+    },
+    {
+      "term": "Mandarin Chinese"
+    },
+    {
+      "term": "narrative listening"
+    },
+    {
+      "term": "temporal response function"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.43127",
@@ -39,15 +64,12 @@
       "award_number": "32300856"
     }
   ],
-  "title": "TSH sEEG dataset: an sEEG dataset of natural Mandarin narrative comprehension",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg",
     "anat"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "184 GB (226 files)"
   ],
@@ -72,32 +94,5 @@
     ".txt",
     ".yml"
   ],
-  "description": "A stereo-electroencephalography (sEEG) dataset recorded from 19 participants with 2,882 implanted electrode contacts while they listened to an approximately 80-minute Mandarin Chinese audiobook, The Straw House. The release includes speech-derived features (acoustic metrics, phoneme/character/sentence boundaries, lexical properties such as GPT-2 surprisal and entropy, and syntactic annotations), preprocessed broadband and high-gamma signals, and tutorials. Recordings are validated with event-related response and multivariate temporal response function analyses, providing a benchmark for natural Mandarin speech comprehension.",
-  "methods_description": "Participants with implanted depth sEEG electrodes passively listened to an ~80-minute Mandarin audiobook. Data were recorded with a Natus Quantum SEEG system at 2048 Hz at the First Affiliated Hospital, Zhejiang University School of Medicine. Stimulus features were generated for acoustic, segmentation, and lexical properties, with syntactic annotations from HanLP. Validation used ERP and TRF analyses.",
-  "keywords": [
-    {
-      "term": "stereo-electroencephalography"
-    },
-    {
-      "term": "sEEG"
-    },
-    {
-      "term": "speech comprehension"
-    },
-    {
-      "term": "Mandarin Chinese"
-    },
-    {
-      "term": "naturalistic listening"
-    },
-    {
-      "term": "temporal response function"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "ff1cdf11cc9006a26ee5bf790ceacbd63f22a07cd4fa4066ba009e1d4e6bd15a"
+  "source_hash": "54b4bdb5d8fa46551d99ee69292163c15be07a1ed4687e4d9513d9e835a558c1"
 }
