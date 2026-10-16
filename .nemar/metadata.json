@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Jie-2026-seeg",
-  "description": "A stereo-EEG (sEEG) dataset recorded from 19 participants with 2,882 depth electrode contacts while they listened to an 80-minute Mandarin Chinese audiobook, The Straw House. It includes speech-material features (acoustic, segmentation boundaries, lexical and syntactic annotations) and tutorials for preprocessing and validation. The recordings are validated with event-related response and multivariate temporal response function analyses, and the dataset serves as a benchmark for studying natural Mandarin speech comprehension.",
-  "methods_description": "Participants passively listened to an 80-minute Mandarin audiobook while sEEG was recorded with Sinovation depth electrodes on a Natus Quantum SEEG system at 2048 Hz at The First Affiliated Hospital, Zhejiang University School of Medicine. Defaced T1w anatomical scans and contact coordinates in native and MNI space are provided. Stimulus features include acoustic envelope and mel spectrogram, phoneme/character/sentence boundaries, and GPT-2 surprisal and HanLP syntax. Validation used ERP and TRF analyses.",
+  "title": "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension (Jie-2026-seeg)",
+  "description": "This dataset contains stereo-EEG (sEEG) recordings from 19 participants with 2,882 depth electrode contacts while they listened to an 80-minute Mandarin Chinese audiobook, The Straw House. It includes speech-material features (acoustic, boundary and lexical/syntactic annotations), defaced T1w anatomy, contact coordinates, and preprocessed derivatives. Event-related response and multivariate temporal response function analyses validate the recordings, and tutorials are provided. The dataset serves as a benchmark for studying natural Mandarin speech comprehension.",
+  "methods_description": "Participants passively listened to an 80-minute Mandarin audiobook while sEEG was recorded with a Natus Quantum SEEG system at 2048 Hz using Sinovation depth electrodes at The First Affiliated Hospital, Zhejiang University School of Medicine. Stimulus features included acoustic envelope and mel spectrograms, phoneme/character/sentence boundaries, and lexical properties such as GPT-2 surprisal and HanLP syntax. Validation used ERP and multivariate TRF analyses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,6 +22,9 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "intracranial EEG"
+    },
+    {
       "term": "speech comprehension"
     },
     {
@@ -32,11 +35,6 @@
     },
     {
       "term": "temporal response function"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -96,5 +94,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "828c1533b8f20b4e2aa85f7d6111eede564a682b9a01256088848a5b004b076f"
+  "source_hash": "fbcbfc7a631bb704bc22fbe5e852df0abf2995e3a9e9cef5874b3db09d07091d"
 }
