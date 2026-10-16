@@ -1,5 +1,5 @@
 {
-  "Name": "TSH sEEG dataset: an sEEG dataset of natural Mandarin narrative comprehension",
+  "Name": "Jie-2026-seeg",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
