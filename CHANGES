@@ -1,0 +1,2 @@
+1.0.0 2026-10-21
+  - README: sub-08 sampling rate most likely 16384 Hz (EDF record duration 0.003906 s is 1/256 s truncated), sidecar kept at the header value; sub-05 and sub-09 recordings end during block_08 (309.4 s and 378.4 s of about 380 s).
