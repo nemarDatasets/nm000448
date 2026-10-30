@@ -119,3 +119,26 @@ Figure 5:
 conda run -n TSH-base python "code/technical validation/Fig5_TRF.py"
 conda run -n TSH-mlab-vis python "code/technical validation/Fig5_TRF_peak_coords.py"
 ```
+
+## Channel types and EDF scaling (Oct 2026, external review)
+
+- Polysomnography inputs: in sub-04, sub-08, sub-13, sub-16 and sub-18 the EDF holds a block of channels with
+  polysomnography labels (10-20 scalp positions such as `F3`/`Cz`, `E1`/`E2`, `M1`/`M2`, `Chin1`-`Chin3`, `LLM`/`RLM`;
+  sometimes written with a space, e.g. `F 4`). The deposit typed them SEEG because the authors' channel-typing rule
+  (`code/preprocess/edf_channels.py`) treats every unrecognised label as an intracranial contact. None of them is in the
+  authors' localization table (`status_description` 'no localization'), so they are not implanted contacts. The release
+  does not state what each input records, so they are typed `MISC`, with the label convention in `description`.
+  The channels labelled `ECG` in sub-05 and sub-06 are typed `ECG`. All other channels are unchanged.
+- EDF physical range: for the sEEG and auxiliary channels the EDF headers give physical minimum > physical maximum
+  (e.g. 8711 / -8711 uV for digital -32768 / 32767; 5151600 / -5151600 for the DC inputs). EDF maps digital to physical
+  values linearly through these fields, so readers (MNE included) apply the header's sign. The EDF files are byte-identical
+  to the deposit and are not changed; keep the polarity in mind when comparing with other datasets.
+
+## Overlap with other NEMAR datasets (Oct 2026)
+
+nm000605 (OSF jaq8e, preprocessed sEEG at 128 Hz for the Cortex 2025 speech-envelope article) holds the same
+recordings of 18 of the 19 participants here, preprocessed (derivative). Matching by contact names and MNI coordinates
+(identical to 0.01 mm): nm000605 sub-01..sub-05 = sub-01..sub-05 here; nm000605 sub-07 = sub-06 (92 of 102 shared
+contacts at identical positions); sub-09 = sub-07, sub-10 = sub-08, sub-11 = sub-09, sub-13 = sub-10, sub-14 = sub-11,
+sub-16 = sub-13, sub-17 = sub-14, sub-18 = sub-15, sub-19 = sub-16, sub-20 = sub-17, sub-21 = sub-18, sub-22 = sub-19.
+sub-12 here has no counterpart in nm000605, and nm000605 sub-08 matches no participant here. Count these people once.
