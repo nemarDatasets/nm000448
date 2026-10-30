@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension (Jie-2026-seeg)",
-  "description": "This dataset contains stereo-EEG (sEEG) recordings from 19 participants with 2,882 depth electrode contacts while they listened to an 80-minute Mandarin Chinese audiobook, The Straw House. It includes speech-material features (acoustic, boundary and lexical/syntactic annotations), defaced T1w anatomy, contact coordinates, and preprocessed derivatives. Event-related response and multivariate temporal response function analyses validate the recordings, and tutorials are provided. The dataset serves as a benchmark for studying natural Mandarin speech comprehension.",
-  "methods_description": "Participants passively listened to an 80-minute Mandarin audiobook while sEEG was recorded with a Natus Quantum SEEG system at 2048 Hz using Sinovation depth electrodes at The First Affiliated Hospital, Zhejiang University School of Medicine. Stimulus features included acoustic envelope and mel spectrograms, phoneme/character/sentence boundaries, and lexical properties such as GPT-2 surprisal and HanLP syntax. Validation used ERP and multivariate TRF analyses.",
+  "description": "A stereo-EEG (sEEG) dataset recorded from 19 participants with 2,882 depth electrode contacts while they listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The release includes acoustic, boundary, and lexical/syntactic features of the speech materials. The recordings are validated with event-related response and multivariate temporal response function analyses, and tutorials for preprocessing and validation are provided. The dataset serves as a benchmark for studying natural Mandarin speech comprehension.",
+  "methods_description": "Continuous sEEG was recorded with a Natus Quantum SEEG system at 2048 Hz using Sinovation depth electrodes at The First Affiliated Hospital, Zhejiang University School of Medicine. Participants passively listened to an 80-minute Mandarin audiobook. T1w anatomical images were acquired and defaced, and contact coordinates are provided in native and MNI spaces.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,19 +22,24 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "sEEG"
     },
     {
-      "term": "speech comprehension"
+      "term": "natural speech comprehension"
     },
     {
       "term": "Mandarin Chinese"
     },
     {
-      "term": "naturalistic listening"
+      "term": "temporal response function"
     },
     {
-      "term": "temporal response function"
+      "term": "event-related potentials"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -94,5 +99,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fbcbfc7a631bb704bc22fbe5e852df0abf2995e3a9e9cef5874b3db09d07091d"
+  "source_hash": "edfa95846b8dbc0b9886b6fed53658c1fb7ef1c3d70f389e01d7d020ac08a92f"
 }
