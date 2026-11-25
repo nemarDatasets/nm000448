@@ -142,3 +142,7 @@ recordings of 18 of the 19 participants here, preprocessed (derivative). Matchin
 contacts at identical positions); sub-09 = sub-07, sub-10 = sub-08, sub-11 = sub-09, sub-13 = sub-10, sub-14 = sub-11,
 sub-16 = sub-13, sub-17 = sub-14, sub-18 = sub-15, sub-19 = sub-16, sub-20 = sub-17, sub-21 = sub-18, sub-22 = sub-19.
 sub-12 here has no counterpart in nm000605, and nm000605 sub-08 matches no participant here. Count these people once.
+
+## Ethics
+
+Approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (`Reference Number: 2017-326`); written informed consent was provided by all 19 participants. Quoted verbatim from Wang et al. (2025), *Cortex* 186:1–10 (https://doi.org/10.1016/j.cortex.2025.02.015, Section 2.1), which first presented this 19-patient *The Straw House* natural Mandarin narrative comprehension sEEG cohort: "All participants had been implanted with intracranial electrodes as a part of their clinical evaluations for epilepsy surgery in the First Affiliated Hospital, School of Medicine, Zhejiang University. ... The written informed consent was provided by all participants. The study was approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326)."

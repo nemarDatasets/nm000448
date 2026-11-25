@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension (Jie-2026-seeg)",
+  "title": "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension",
   "description": "A large stereo-electroencephalography (sEEG) dataset recorded from 19 participants with 2,882 depth electrode contacts while they passively listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The release includes speech-material features (acoustic, boundary and lexical/syntactic annotations), contact coordinates with anatomical labels, and preprocessed derivatives. Recordings are validated with event-related response and multivariate temporal response function analyses, and tutorials are provided. The dataset serves as a benchmark for studying natural Mandarin speech comprehension.",
   "methods_description": "sEEG was recorded with a Natus Quantum SEEG system at 2048 Hz using Sinovation depth electrodes at the First Affiliated Hospital, Zhejiang University School of Medicine. Participants passively listened to an 80-minute Mandarin audiobook in blocks (81.7-120.7 min per recording). T1w anatomical images were acquired and defaced, and contact coordinates are provided in native and MNI space.",
   "license": "CC-BY-4.0",
