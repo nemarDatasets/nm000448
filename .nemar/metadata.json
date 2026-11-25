@@ -2,42 +2,48 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension",
-  "description": "A large stereo-electroencephalography (sEEG) dataset recorded from 19 participants with 2,882 depth electrode contacts while they passively listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The release includes speech-material features (acoustic, boundary and lexical/syntactic annotations), contact coordinates with anatomical labels, and preprocessed derivatives. Recordings are validated with event-related response and multivariate temporal response function analyses, and tutorials are provided. The dataset serves as a benchmark for studying natural Mandarin speech comprehension.",
-  "methods_description": "sEEG was recorded with a Natus Quantum SEEG system at 2048 Hz using Sinovation depth electrodes at the First Affiliated Hospital, Zhejiang University School of Medicine. Participants passively listened to an 80-minute Mandarin audiobook in blocks (81.7-120.7 min per recording). T1w anatomical images were acquired and defaced, and contact coordinates are provided in native and MNI space.",
+  "description": "A stereo-EEG (sEEG) dataset recorded from 19 epilepsy patients, with 2,882 depth electrode contacts in total, while they passively listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The release includes speech-material features (acoustic, segmentation boundary, and lexical/syntactic annotations), contact coordinates with anatomical labels, and tutorials for preprocessing, ERP, and temporal response function (TRF) analyses. It is intended as a benchmark for studying natural Mandarin speech comprehension.",
+  "methods_description": "Recordings were made with a Natus Quantum SEEG system at 2048 Hz using Sinovation depth electrodes, at the First Affiliated Hospital, Zhejiang University School of Medicine. Participants passively listened to the audiobook in blocks, and each recording lasted 81.7-120.7 minutes. Defaced T1-weighted anatomical images and contact coordinates in native and MNI space are provided. The data were validated with event-related responses and multivariate TRF analyses.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Zhenxiong Jie": {},
-    "Jiajie Zou": {},
+    "Jiajie Zou": {
+      "orcid": "0009-0009-9054-117X"
+    },
     "Di Chen": {},
     "Dengchang Wu": {},
     "Xing Zhang": {},
-    "Yuehui Ma": {},
+    "Yuehui Ma": {
+      "orcid": "0009-0008-6666-5191"
+    },
     "Nai Ding": {},
     "Max Wolpert": {},
     "Kang Wang": {}
   },
   "keywords": [
     {
-      "term": "stereo-EEG"
+      "term": "sEEG"
     },
     {
       "term": "intracranial EEG"
     },
     {
-      "term": "natural speech comprehension"
+      "term": "speech comprehension"
     },
     {
       "term": "Mandarin Chinese"
     },
     {
+      "term": "naturalistic listening"
+    },
+    {
       "term": "temporal response function"
     },
     {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "audiobook listening"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -55,6 +61,11 @@
       "identifier": "https://nemar.org/dataset/nm000448",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2025.02.015",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -97,5 +108,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2e449b82e93b16c7803b904ee52361fb411fbd35996016a10382b9f19382bab7"
+  "source_hash": "5a9718ef0458597a6a259d2520435e180fc5207f2032de14adce7e925df98831"
 }
