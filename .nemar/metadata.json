@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension",
-  "description": "A stereo-EEG (sEEG) dataset recorded from 19 epilepsy patients, with 2,882 depth electrode contacts in total, while they passively listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The release includes speech-material features (acoustic, segmentation boundary, and lexical/syntactic annotations), contact coordinates with anatomical labels, and tutorials for preprocessing, ERP, and temporal response function (TRF) analyses. It is intended as a benchmark for studying natural Mandarin speech comprehension.",
-  "methods_description": "Recordings were made with a Natus Quantum SEEG system at 2048 Hz using Sinovation depth electrodes, at the First Affiliated Hospital, Zhejiang University School of Medicine. Participants passively listened to the audiobook in blocks, and each recording lasted 81.7-120.7 minutes. Defaced T1-weighted anatomical images and contact coordinates in native and MNI space are provided. The data were validated with event-related responses and multivariate TRF analyses.",
+  "description": "Stereo-EEG (sEEG) recordings from 19 epilepsy patients with 2,882 depth electrode contacts, collected while they listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The dataset includes speech-material features (acoustic, segmentation boundaries, lexical and syntactic annotations), contact coordinates with anatomical labels, and defaced T1-weighted anatomy. Validation with event-related responses and multivariate temporal response function analyses is provided, together with tutorials for preprocessing. It serves as a benchmark for studying natural Mandarin speech comprehension.",
+  "methods_description": "Recordings were acquired at the First Affiliated Hospital, Zhejiang University School of Medicine, using a Natus Quantum SEEG system with Sinovation depth electrodes at 2048 Hz. Participants passively listened to the audiobook in 8 blocks. T1w images were defaced and contact coordinates are provided in native and MNI space.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,7 @@
   },
   "keywords": [
     {
-      "term": "sEEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "intracranial EEG"
@@ -35,7 +35,7 @@
       "term": "Mandarin Chinese"
     },
     {
-      "term": "naturalistic listening"
+      "term": "natural narrative listening"
     },
     {
       "term": "temporal response function"
@@ -108,5 +108,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5a9718ef0458597a6a259d2520435e180fc5207f2032de14adce7e925df98831"
+  "source_hash": "cd921b4286bfcb4cbd9198c17b427c53fda41d4a33c5d7e324c6dacf29bf6725"
 }
