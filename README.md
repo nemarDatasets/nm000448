@@ -146,3 +146,16 @@ sub-12 here has no counterpart in nm000605, and nm000605 sub-08 matches no parti
 ## Ethics
 
 Approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (`Reference Number: 2017-326`); written informed consent was provided by all 19 participants. Quoted verbatim from Wang et al. (2025), *Cortex* 186:1–10 (https://doi.org/10.1016/j.cortex.2025.02.015, Section 2.1), which first presented this 19-patient *The Straw House* natural Mandarin narrative comprehension sEEG cohort: "All participants had been implanted with intracranial electrodes as a part of their clinical evaluations for epilepsy surgery in the First Affiliated Hospital, School of Medicine, Zhejiang University. ... The written informed consent was provided by all participants. The study was approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326)."
+
+## Citation and contact
+
+Zhenxiong Jie, Jiajie Zou, Di Chen, Dengchang Wu, Xing Zhang, Yuehui Ma, Nai Ding, Max Wolpert, Kang Wang. "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension". https://www.scidb.cn/en/detail?dataSetId=d2a1d98967bf4bd3a2c997d066f3e383. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent provided by all 19 participants. Quoted from the primary publication presenting this 19-patient 'The Straw House' sEEG cohort, Wang et al. (2025), Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015, Section 2.1: "All participants had been implanted with intracranial electrodes as a part of their clinical evaluations for epilepsy surgery in the First Affiliated Hospital, School of Medicine, Zhejiang University. ... The written informed consent was provided by all participants. The study was approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326).".
+
+## At a glance
+
+- 19 participant(s); task(s): TSH (conversion is signal-identical; details in Conversion below).

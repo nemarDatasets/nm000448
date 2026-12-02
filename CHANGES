@@ -1,3 +1,10 @@
+1.0.2 2026-12-02
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-11-25
   - Added verified EthicsApprovals (Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University, Reference Number: 2017-326) from Wang et al. (2025), Cortex 186:1-10 (doi:10.1016/j.cortex.2025.02.015) to dataset_description.json and README.md Ethics section.
   - Removed citation-style suffix from dataset_description.json Name (now 'TSH sEEG Dataset — Natural Mandarin Narrative Comprehension'), synchronized .nemar/metadata.json title, and bumped Version to 1.0.1.
