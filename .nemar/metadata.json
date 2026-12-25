@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "TSH sEEG Dataset — Natural Mandarin Narrative Comprehension",
-  "description": "A large stereo-EEG (sEEG) dataset recorded from 19 epilepsy patients with 2,882 depth electrode contacts while they passively listened to an 80-minute Mandarin Chinese audiobook, The Straw House. It includes speech-material features (acoustic, boundary and lexical/syntactic annotations), contact coordinates with anatomical labels, and tutorials for preprocessing, ERP and temporal response function (TRF) validation analyses. The dataset serves as a benchmark for studying natural Mandarin speech comprehension.",
-  "methods_description": "sEEG was recorded with a Natus Quantum SEEG system using Sinovation depth electrodes at 2048 Hz at the First Affiliated Hospital, Zhejiang University School of Medicine. Participants passively listened to an 80-minute Mandarin audiobook divided into blocks. T1w anatomical images were defaced, and contact coordinates are provided in native and MNI152 space.",
+  "title": "An sEEG dataset of natural Mandarin narrative comprehension",
+  "description": "A large stereo-EEG (sEEG) dataset recorded from 19 epilepsy patients with 2,882 depth electrode contacts while they passively listened to an 80-minute Mandarin Chinese audiobook, The Straw House. The release includes speech-material features (acoustic, boundary, and lexical/syntactic annotations), contact coordinates with anatomical labels, and tutorials for preprocessing and validation. Validation analyses with event-related responses and multivariate temporal response functions make it a benchmark for natural Mandarin speech comprehension.",
+  "methods_description": "sEEG was recorded with a Natus Quantum SEEG system using Sinovation depth electrodes at 2048 Hz (one subject's header reports 16385.05 Hz) at the First Affiliated Hospital, Zhejiang University School of Medicine. Participants passively listened to the audiobook in blocks. Defaced T1w anatomical images and contact coordinates in native and MNI space are provided.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -108,5 +108,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "98fff59a049e8a6eb16f7f50601058cd069c1950cad7bbd6b02f5343f6f63f34"
+  "source_hash": "a138a92521a1e6cbf8f3341adde4b0733554ac849bee7b7b40834ec6524f8b5e"
 }
