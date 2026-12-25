@@ -1,5 +1,7 @@
 # TSH sEEG Dataset — Natural Mandarin Narrative Comprehension
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 > Large stereo-EEG (sEEG) recordings while 19 participants listened to an 80-minute Mandarin audiobook (*The Straw House*), with rich speech-material features and validation tutorials.
 
 | | |
