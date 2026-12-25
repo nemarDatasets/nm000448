@@ -1,3 +1,5 @@
+1.0.3	2026-12-25
+	- Name set to the ScienceDB dataset title verbatim; README heading aligned.
 1.0.2 2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: SourceDatasets DOI bare.

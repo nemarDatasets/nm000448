@@ -1,4 +1,4 @@
-# TSH sEEG Dataset — Natural Mandarin Narrative Comprehension
+# An sEEG dataset of natural Mandarin narrative comprehension
 
 The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
