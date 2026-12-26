@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An sEEG dataset of natural Mandarin narrative comprehension",
-  "description": "Raw stereo-EEG (sEEG) recordings from 19 participants listening to a Mandarin audiobook, The Straw House, totaling 29.74 hours, including about 80 minutes of story material. Each participant has one continuous EDF recording and one defaced T1-weighted MRI. The release also provides contact coordinates, speech features, linguistic annotations, preprocessing code and derived analyses to support research on natural narrative comprehension.",
-  "methods_description": "sEEG was recorded with a Natus Quantum system and Sinovation depth electrodes while participants passively listened to the audiobook. Recordings were made at 2,048 Hz (and about 16,385 Hz for one file in this release). Each participant also has a T1-weighted MRI, defaced with FreeSurfer mri_deface. Post-implant CT volumes were excluded for privacy.",
+  "description": "Raw stereo-EEG (sEEG) recordings from 19 participants with implanted depth electrodes who passively listened to a Mandarin audiobook, The Straw House. The release includes one continuous EDF and one defaced T1-weighted MRI per participant, contact coordinates, speech features, linguistic annotations, and preprocessing and analysis code. It supports research on the neural basis of natural narrative and language comprehension.",
+  "methods_description": "sEEG was recorded with a Natus Quantum system and Sinovation depth electrodes while participants passively listened to approximately 80 minutes of story material. Sampling rates were 2048 Hz for most recordings and about 16 kHz for one in the deposited files. T1-weighted MRI scans were defaced with FreeSurfer mri_deface. Preprocessed derivatives use bipolar referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,10 @@
   },
   "keywords": [
     {
-      "term": "stereo-EEG"
-    },
-    {
       "term": "sEEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "narrative comprehension"
@@ -41,7 +38,10 @@
       "term": "speech perception"
     },
     {
-      "term": "natural language processing"
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "naturalistic listening"
     }
   ],
   "related_identifiers": [
@@ -99,7 +99,6 @@
     ".md",
     ".npz",
     ".pkl",
-    ".png",
     ".pt",
     ".py",
     ".svg",
@@ -107,5 +106,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1a71d1f21378fe119684d3125726a8be52fa19b5b5e16c37676cf15db3b04287"
+  "source_hash": "c76537a47e8e3c7da3463510c8ff19cff0475a0f0aa349ce1a57ef8f7cf21413"
 }
