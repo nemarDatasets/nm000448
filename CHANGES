@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+	- Describe file layout, clarify sampling rates and distinguish the tutorial example from raw recordings. Rename the channel classification script and omit 28 rendered PNG plots.
+
 1.0.4	2026-12-26
 	- Restore the ScienceDB V1 checksum manifest, align creator order and cite the dataset paper for approval and consent.
 	- Document EDF header fields, T1w defacing evidence, sampling rates and channel counts. Remove inferred participant links from the README and correction script.

@@ -16,11 +16,20 @@ All 19 V1 EDF recordings are retained. The 19 post-implant CT volumes were exclu
 
 Participant columns use BIDS names. The participant table adds coordinate row counts and regional summaries. Electrode tables include native and MNI coordinates, source anatomical labels and a coarse AAL3 lookup. The 2,882 implanted contacts reported by the authors and the 2,934 rows in the coordinate tables are different counts. Use the implant column for the reported total.
 
+## File layout
+
+Outside `derivatives/`, the 39 recording and imaging files comprise 19 raw EDFs in `sub-*/ieeg/`, 19 T1w scans in `sub-*/anat/` and one example high-gamma FIF in `Tutorial/outputs/`. The example reuses study data. Only the EDFs contribute to the recording hours.
+
+- `coords/` contains contact coordinates and anatomical labels. The participant folders also contain channel, event and electrode tables.
+- `stimuli/` contains speech features and annotations. The analysis scripts are in `code/` and the notebooks are in `Tutorial/`.
+- `derivatives/sEEGprep/` contains 40 FIF files for the broadband and high-gamma series, including two continuation files. `derivatives/Proc/` holds analysis outputs.
+- `derivatives/Figures/` retains seven SVG plots. The 28 rendered PNG plots are omitted from this revision because the identifier screen cannot inspect them. Their original paths and checksums remain in the V1 manifest.
+
 ## Task and recording
 
 `task-TSH` denotes passive listening to the audiobook. Event labels such as `block_02` identify the source story blocks. Event times are in seconds from the recording start. Block markers vary across files. Two recordings end during the final block, so some stimulus annotations extend beyond the data. See the [timing analysis](code/receipts/2026-10-22_sub-08-rate-block08.md).
 
-The authors used a Natus Quantum system with Sinovation depth electrodes. The raw acquisition reference is unspecified in V1 and recorded as `n/a`. The separately distributed preprocessed data in `derivatives/sEEGprep/` use bipolar referencing. The paper reports acquisition at 16,384 Hz for two participants and 2,048 Hz for the other 17. V1 instead has 18 EDFs at 2,048 Hz and one at about 16,385.05 Hz (64 samples per 0.003906-second record). The sidecars retain the deposited rates. The short EDF duration field may explain the deviation from 16,384 Hz. The discrepancy in the number of high-rate files remains unresolved.
+The authors used a Natus Quantum system with Sinovation depth electrodes. The raw acquisition reference is unspecified in V1 and recorded as `n/a`. The separately distributed preprocessed data in `derivatives/sEEGprep/` use bipolar referencing. The paper reports acquisition at 16384 Hz for two participants and 2048 Hz for the other 17. V1 instead has 18 EDFs at 2048 Hz and one at about 16385.05 Hz (64 samples per 0.003906-second record). The sidecars retain the deposited rates. The short EDF duration field may explain the deviation from 16384 Hz. The discrepancy in the number of high-rate files remains unresolved.
 
 Each EDF stores 276 channels, including auxiliary and unlocalized inputs. Across 19 channel tables, 4,762 rows are typed SEEG, 465 MISC and 17 ECG. These input counts include unused channels and do not measure implanted contacts. The conversion added the task label to channel filenames and reclassified unlocalized polysomnography inputs as MISC and ECG-labelled inputs as ECG. Some EDF physical minima exceed their maxima. Readers applying the header scaling will preserve that polarity.
 
