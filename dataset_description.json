@@ -2,15 +2,15 @@
   "Name": "An sEEG dataset of natural Mandarin narrative comprehension",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "License": "CC-BY-4.0",
   "Authors": [
     "Zhenxiong Jie",
     "Jiajie Zou",
-    "Di Chen",
     "Dengchang Wu",
-    "Xing Zhang",
+    "Di Chen",
     "Yuehui Ma",
+    "Xing Zhang",
     "Nai Ding",
     "Max Wolpert",
     "Kang Wang"
@@ -23,10 +23,9 @@
     "https://github.com/ZhenxiongJie/TSH-sEEG-Dataset",
     "https://doi.org/10.57760/sciencedb.43127",
     "https://www.scidb.cn/en/detail?dataSetId=d2a1d98967bf4bd3a2c997d066f3e383",
-    "https://doi.org/10.1016/j.cortex.2025.02.015"
+    "https://doi.org/10.1038/s41597-026-08918-1"
   ],
-  "DatasetDOI": "doi:10.57760/sciencedb.43127",
-  "HowToAcknowledge": "Cite: Jie Z, Zou J, Wu D, Chen D, Ma Y, Zhang X, Ding N, Wolpert M, Wang K (2026). An sEEG dataset of natural Mandarin narrative comprehension. Science Data Bank. doi:10.57760/sciencedb.43127 (manuscript citation 'TBD' in the deposit README)",
+  "HowToAcknowledge": "Jie Z, Zou J, Wu D, Chen D, Ma Y, Zhang X, Ding N, Wolpert M, Wang K (2026). An sEEG dataset of natural Mandarin narrative comprehension. Science Data Bank, V1. https://doi.org/10.57760/sciencedb.43127",
   "SourceDatasets": [
     {
       "DOI": "10.57760/sciencedb.43127",
@@ -35,6 +34,6 @@
     }
   ],
   "EthicsApprovals": [
-    "Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326); written informed consent provided by all 19 participants. Quoted from the primary publication presenting this 19-patient 'The Straw House' sEEG cohort, Wang et al. (2025), Cortex 186:1-10, doi:10.1016/j.cortex.2025.02.015, Section 2.1: \"All participants had been implanted with intracranial electrodes as a part of their clinical evaluations for epilepsy surgery in the First Affiliated Hospital, School of Medicine, Zhejiang University. ... The written informed consent was provided by all participants. The study was approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326).\""
+    "This study was approved by the Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University (Reference Number: 2017-326). Written informed consent was obtained from all participants to authorize data collection and the public release of anonymized data."
   ]
 }

@@ -6,10 +6,10 @@
   "Authors": [
     "Zhenxiong Jie",
     "Jiajie Zou",
-    "Di Chen",
     "Dengchang Wu",
-    "Xing Zhang",
+    "Di Chen",
     "Yuehui Ma",
+    "Xing Zhang",
     "Nai Ding",
     "Max Wolpert",
     "Kang Wang"
@@ -22,7 +22,8 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.57760/sciencedb.43127",
+      "DOI": "10.57760/sciencedb.43127",
+      "URL": "https://www.scidb.cn/en/detail?dataSetId=d2a1d98967bf4bd3a2c997d066f3e383",
       "Version": "V1"
     }
   ]

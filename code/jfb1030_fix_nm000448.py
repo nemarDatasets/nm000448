@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jfb1030 fixes for nm000448 (external review by J. Gadonneix, Oct 2026). Applies on top of J. Gadonneix's PR #1
+"""jfb1030 fixes for the TSH dataset (external review by J. Gadonneix, Oct 2026). Applies on top of J. Gadonneix's PR #1
 (sub-08 rate and block_08 truncation, README + CHANGES), which covers issue 1. Idempotent; run from the dataset root
 (or pass it as argv[1]); prints what it changed. Text files only; the EDF files stay byte-identical to the deposit.
 
@@ -94,26 +94,14 @@ EXTRA = """
 """
 if "## Channel types and EDF scaling (Oct 2026" not in r:
     r = r.rstrip("\n") + "\n" + EXTRA
-OVERLAP = """
-## Overlap with other NEMAR datasets (Oct 2026)
-
-nm000605 (OSF jaq8e, preprocessed sEEG at 128 Hz for the Cortex 2025 speech-envelope article) holds the same
-recordings of 18 of the 19 participants here, preprocessed (derivative). Matching by contact names and MNI coordinates
-(identical to 0.01 mm): nm000605 sub-01..sub-05 = sub-01..sub-05 here; nm000605 sub-07 = sub-06 (92 of 102 shared
-contacts at identical positions); sub-09 = sub-07, sub-10 = sub-08, sub-11 = sub-09, sub-13 = sub-10, sub-14 = sub-11,
-sub-16 = sub-13, sub-17 = sub-14, sub-18 = sub-15, sub-19 = sub-16, sub-20 = sub-17, sub-21 = sub-18, sub-22 = sub-19.
-sub-12 here has no counterpart in nm000605, and nm000605 sub-08 matches no participant here. Count these people once.
-"""
-if "## Overlap with other NEMAR datasets" not in r:
-    r = r.rstrip("\n") + "\n" + OVERLAP
 wr("README.md", r)
 c = rd("CHANGES")
 B = ("  - (Oct 2026, external review by J. Gadonneix) channels.tsv: polysomnography inputs of sub-04/08/13/16/18 typed MISC "
      "(were SEEG; not in the authors' localization table), 'ECG' channels of sub-05/06 typed ECG; README: EDF physical "
-     "min > max as deposited; README: overlap with nm000605 (18 shared participants).\n")
+     "min > max as deposited.\n")
 if B not in c:
     a, b = c.split("\n", 1)
     c = a + "\n" + B + b
 wr("CHANGES", c)
-print("nm000448 changed:", changed if changed else "nothing (already applied)")
+print("the TSH dataset changed:", changed if changed else "nothing (already applied)")
 print({k: len(v) for k, v in summary.items()})

@@ -1,6 +1,6 @@
-"""EDF header rates, block durations and block_08 truncation in nm000448.
+"""EDF header rates, block durations and block_08 truncation in the TSH dataset.
 
-Usage: python 2026-10-22_sub-08-rate-block08.py <nm000448 root>
+Usage: python 2026-10-22_sub-08-rate-block08.py <dataset root>
 """
 
 import csv
@@ -14,7 +14,7 @@ from pathlib import Path
 
 import mne
 
-MANIFEST = "sourcedata/scidb_v1/scidb_v1_md5_manifest.tsv"
+MANIFEST = "code/receipts/scidb_v1_md5_manifest.tsv"
 TRUE_RATE = 16384
 
 

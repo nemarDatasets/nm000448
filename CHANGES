@@ -1,17 +1,22 @@
+1.0.4	2026-12-26
+	- Restore the ScienceDB V1 checksum manifest, align creator order and cite the dataset paper for approval and consent.
+	- Document EDF header fields, T1w defacing evidence, sampling rates and channel counts. Remove inferred participant links from the README and correction script.
+	- Clarify the listening task, include the CC BY 4.0 license and add NeuralReport quality control.
+
 1.0.3	2026-12-25
 	- Name set to the ScienceDB dataset title verbatim; README heading aligned.
-1.0.2 2026-12-02
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+1.0.2	2026-12-02
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- Enrichment: SourceDatasets DOI bare.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Version in dataset_description.json set to 1.0.2 (was 1.0.1).
 
-1.0.1 2026-11-25
-  - Added verified EthicsApprovals (Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University, Reference Number: 2017-326) from Wang et al. (2025), Cortex 186:1-10 (doi:10.1016/j.cortex.2025.02.015) to dataset_description.json and README.md Ethics section.
-  - Removed citation-style suffix from dataset_description.json Name (now 'TSH sEEG Dataset — Natural Mandarin Narrative Comprehension'), synchronized .nemar/metadata.json title, and bumped Version to 1.0.1.
+1.0.1	2026-11-25
+	- Added verified EthicsApprovals (Ethics Committee of the First Affiliated Hospital, School of Medicine, Zhejiang University, Reference Number: 2017-326) from Wang et al. (2025), Cortex 186:1-10 (doi:10.1016/j.cortex.2025.02.015) to dataset_description.json and README.md Ethics section.
+	- Removed citation-style suffix from dataset_description.json Name (now 'TSH sEEG Dataset — Natural Mandarin Narrative Comprehension'), synchronized .nemar/metadata.json title, and bumped Version to 1.0.1.
 
-1.0.0 2026-10-21
-  - (Oct 2026, external review by J. Gadonneix) channels.tsv: polysomnography inputs of sub-04/08/13/16/18 typed MISC (were SEEG; not in the authors' localization table), 'ECG' channels of sub-05/06 typed ECG; README: EDF physical min > max as deposited; README: overlap with nm000605 (18 shared participants).
-  - README: sub-08 sampling rate most likely 16384 Hz (EDF record duration 0.003906 s is 1/256 s truncated), sidecar kept at the header value; sub-05 and sub-09 recordings end during block_08 (309.4 s and 378.4 s of about 380 s).
+1.0.0	2026-10-21
+	- (Oct 2026, external review by J. Gadonneix) channels.tsv: polysomnography inputs of sub-04/08/13/16/18 typed MISC (were SEEG; not in the authors' localization table), 'ECG' channels of sub-05/06 typed ECG; README: EDF physical min > max as deposited.
+	- README: sub-08 sampling rate most likely 16384 Hz (EDF record duration 0.003906 s is 1/256 s truncated), sidecar kept at the header value; sub-05 and sub-09 recordings end during block_08 (309.4 s and 378.4 s of about 380 s).
