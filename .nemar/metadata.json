@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An sEEG dataset of natural Mandarin narrative comprehension",
-  "description": "This dataset contains raw stereo-EEG (sEEG) recordings from 19 participants with implanted depth electrodes who listened to a Mandarin audiobook, The Straw House. It includes continuous EDF recordings (29.74 hours in total, with about 80 minutes of story material), defaced T1-weighted MRI, contact coordinates, speech features, linguistic annotations, and preprocessing and analysis code. The data support research on natural language and narrative comprehension in the human brain.",
-  "methods_description": "sEEG was recorded with a Natus Quantum system and Sinovation depth electrodes while participants passively listened to the audiobook (task-TSH). Most recordings were acquired at 2048 Hz, and a few at a higher rate of about 16 kHz. T1-weighted MRI scans were defaced with FreeSurfer mri_deface. Preprocessed derivatives use bipolar referencing and include broadband and high-gamma series.",
+  "description": "Raw stereo-EEG (sEEG) recordings from 19 participants listening to the Mandarin audiobook The Straw House, about 80 minutes of story material within 29.74 hours of total recording. Each participant has one continuous EDF recording and one defaced T1-weighted MRI. The release also includes contact coordinates, speech features, linguistic annotations, preprocessing code, tutorials and derived analyses, supporting research on natural narrative comprehension.",
+  "methods_description": "Participants passively listened to an audiobook (task-TSH) while sEEG was recorded with a Natus Quantum system and Sinovation depth electrodes. Sampling was 2048 Hz for 18 EDFs and about 16385 Hz for one. T1-weighted MRI scans were defaced with FreeSurfer mri_deface. Preprocessed derivatives use bipolar referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
   },
   "keywords": [
     {
-      "term": "sEEG"
+      "term": "stereo-EEG"
     },
     {
-      "term": "stereo-EEG"
+      "term": "sEEG"
     },
     {
       "term": "intracranial EEG"
@@ -41,9 +41,7 @@
       "term": "speech perception"
     },
     {
-      "term": "Language",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007802"
+      "term": "naturalistic listening"
     }
   ],
   "related_identifiers": [
@@ -108,5 +106,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "82001d1c821409a76c655b32c1031d8f85c84674d0612364dbf08cbcae6eef7e"
+  "source_hash": "f21309bfafb9f9fa441614b115c58e0562425f96fe32c9228a81f673b137444d"
 }
