@@ -14,7 +14,7 @@ The source and this redistribution are licensed under [CC BY 4.0](LICENSE). Plea
 
 All 19 V1 EDF recordings are retained. The 19 post-implant CT volumes were excluded because faces could be reconstructed. The 19 T1w scans were defaced. The release includes contact coordinates, speech features and linguistic annotations, preprocessing and validation code, tutorials and derived analyses. It excludes 25 compiled Python files and the source Git ignore file. There is no second copy of the original files under sourcedata.
 
-Participant columns use BIDS names. The participant table adds coordinate row counts and regional summaries. Electrode tables include native and MNI coordinates, source anatomical labels and a coarse AAL3 lookup. The 2,882 implanted contacts reported by the authors and the 2,934 rows in the coordinate tables are different counts. Use the implant column for the reported total.
+Participant columns use BIDS names. The participant table adds coordinate row counts and regional summaries. Electrode tables include native and MNI coordinates, source anatomical labels and a coarse AAL3 lookup. The 2,882 implanted contacts reported by the authors and the 2,934 rows in the coordinate tables are different counts. Use the `n_implanted_contacts` column for the reported total.
 
 ## File layout
 
@@ -35,9 +35,9 @@ Each EDF stores 276 channels, including auxiliary and unlocalized inputs. Across
 
 ## Privacy and quality control
 
-In all 19 EDFs, the patient, recording, start date and start time fields are blank. There is no EDF annotation channel. Event timing comes from separate TSV files. The [timing receipt](code/receipts/2026-10-22_sub-08-rate-block08.md) records comparisons with V1 checksums.
+In all 19 EDFs, the patient, recording, start date and start time fields are blank. The blank date fields contain no calendar dates. There is no EDF annotation channel. Event timing comes from separate TSV files. The [timing receipt](code/receipts/2026-10-22_sub-08-rate-block08.md) records comparisons with V1 checksums.
 
-FreeSurfer `mri_deface` was used on all 19 T1w images. The conversion checks recorded 1,056,923 to 2,070,555 zeroed face voxels per volume, unchanged geometry and no changes outside the face mask. The NIfTI description, auxiliary file and database name fields were empty or whitespace in all 19 reports. Frontal renderings were reviewed in October 2026. All 19 current SHA-256 annex keys match the original reviewed upload (commit `df1206827eeebad653b43b97d98b3b264c6310b6`). This comparison links the current scans to the earlier visual review.
+FreeSurfer `mri_deface` was used on all 19 T1w images. The conversion checks recorded 1,056,923 to 2,070,555 zeroed face voxels per volume, unchanged geometry and no changes outside the face mask. The NIfTI description, auxiliary file and database name fields were empty or whitespace in all 19 reports. Frontal renderings were reviewed in October 2026. All 19 current SHA-256 annex keys match the original reviewed upload (commit `df1206827eeebad653b43b97d98b3b264c6310b6`). The SHA-256 digests of the 19 compressed files also match those keys. The current NIfTI headers have no extensions or text in the description, auxiliary file, database name or intent name fields. The key comparison links the current scans to the earlier visual review.
 
 [NeuralReport](derivatives/neuralreport/report.html) provides metadata and timeline quality checks for the 19 raw recordings.
 

@@ -1,3 +1,8 @@
+1.0.0	2026-12-27
+	- Prepare the first public release from ScienceDB V1 (10.57760/sciencedb.43127). Document blank EDF dates and verification of the defaced T1w files against the reviewed upload.
+	- Restore relative annex links to the 41 processed FIF files and use the standalone CC BY 4.0 legal text.
+	- The entries below retain the earlier private revision numbers. The current title and ethics citation supersede the earlier wording.
+
 1.0.5	2026-12-26
 	- Describe file layout, clarify sampling rates and distinguish the tutorial example from raw recordings. Rename the channel classification script and omit 28 rendered PNG plots.
 
