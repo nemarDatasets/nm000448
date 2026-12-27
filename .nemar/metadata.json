@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An sEEG dataset of natural Mandarin narrative comprehension",
-  "description": "Raw stereo-EEG (sEEG) recordings from 19 participants with implanted depth electrodes who passively listened to an approximately 80-minute Mandarin audiobook, The Straw House. The release includes defaced T1-weighted MRI, contact coordinates, speech features and linguistic annotations, and preprocessed high-gamma derivatives. It supports research on the neural basis of natural narrative and language comprehension.",
-  "methods_description": "sEEG was recorded with a Natus Quantum system and Sinovation depth electrodes while participants passively listened to the audiobook (task-TSH). Most recordings were acquired at 2048 Hz, with one or more at a higher rate. Each participant has one continuous EDF recording and one T1-weighted MRI defaced with FreeSurfer mri_deface. Preprocessed derivatives use bipolar referencing.",
+  "description": "This dataset contains raw stereo-EEG (sEEG) recordings from 19 participants with implanted depth electrodes who listened to a Mandarin audiobook, The Straw House. It includes continuous EDF recordings (29.74 hours in total, with about 80 minutes of story material), defaced T1-weighted MRI, contact coordinates, speech features, linguistic annotations, and preprocessing and analysis code. The data support research on natural language and narrative comprehension in the human brain.",
+  "methods_description": "sEEG was recorded with a Natus Quantum system and Sinovation depth electrodes while participants passively listened to the audiobook (task-TSH). Most recordings were acquired at 2048 Hz, and a few at a higher rate of about 16 kHz. T1-weighted MRI scans were defaced with FreeSurfer mri_deface. Preprocessed derivatives use bipolar referencing and include broadband and high-gamma series.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "speech perception"
+      "term": "intracranial EEG"
     },
     {
       "term": "narrative comprehension"
@@ -38,10 +38,12 @@
       "term": "Mandarin"
     },
     {
-      "term": "intracranial EEG"
+      "term": "speech perception"
     },
     {
-      "term": "high-gamma"
+      "term": "Language",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007802"
     }
   ],
   "related_identifiers": [
@@ -106,5 +108,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2a48a5dc695815374defa7acc5ac289184d0ff62eb295201fc52ef5449cff2b1"
+  "source_hash": "82001d1c821409a76c655b32c1031d8f85c84674d0612364dbf08cbcae6eef7e"
 }
