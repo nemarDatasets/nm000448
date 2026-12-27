@@ -16,6 +16,8 @@ All 19 V1 EDF recordings are retained. The 19 post-implant CT volumes were exclu
 
 Participant columns use BIDS names. The participant table adds coordinate row counts and regional summaries. Electrode tables include native and MNI coordinates, source anatomical labels and a coarse AAL3 lookup. The 2,882 implanted contacts reported by the authors and the 2,934 rows in the coordinate tables are different counts. Use the `n_implanted_contacts` column for the reported total.
 
+18 of the 19 participants are also in NEMAR dataset nm000605, which holds the authors' processed version of recordings from this cohort at 128 Hz. This dataset holds the raw recordings and MRI. The participant labels differ between the two, so count these 18 people only once when you use both. No mapping between the labels is given.
+
 ## File layout
 
 Outside `derivatives/`, the 39 recording and imaging files comprise 19 raw EDFs in `sub-*/ieeg/`, 19 T1w scans in `sub-*/anat/` and one example high-gamma FIF in `Tutorial/outputs/`. The example reuses study data. Only the EDFs contribute to the recording hours.
