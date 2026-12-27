@@ -8,7 +8,7 @@ Jie Z, Zou J, Wu D, Chen D, Ma Y, Zhang X, Ding N, Wolpert M, Wang K (2026). An 
 
 [ScienceDB record](https://www.scidb.cn/en/detail?dataSetId=d2a1d98967bf4bd3a2c997d066f3e383). The DOI now describes V2. This copy uses **V1**, published 20 July 2026. The [V1 checksum manifest](code/receipts/scidb_v1_md5_manifest.tsv) lists the 512 original paths, sizes, MD5 checksums and ScienceDB file identifiers. These describe the source before conversion, including files omitted here. The acquisition receipt records 512 successful MD5 checks.
 
-The source and this redistribution are licensed under [CC BY 4.0](LICENSE). Please credit the creators above and identify any changes you make.
+The source and this redistribution are licensed under [CC BY 4.0](LICENSE). The license file reproduces the [SPDX v3.27.0 text for CC-BY-4.0](https://github.com/spdx/license-list-data/blob/v3.27.0/text/CC-BY-4.0.txt). Please credit the creators above and identify any changes you make.
 
 ## Scope and changes
 
