@@ -1,3 +1,6 @@
+1.0.2	2026-12-31
+  - Restore mode-120000 git-annex symlinks for flattened annex pointers in Tutorial/ and derivatives/.
+
 1.0.1	2026-12-31
   - Remove the 19 T1-weighted structural MRI scans (sub-*/anat/sub-*_T1w.nii.gz), drop their IntendedFor links from sub-*_space-Other_coordsystem.json, and update README.md so the sEEG dataset contains no head MRI volumes.
 
