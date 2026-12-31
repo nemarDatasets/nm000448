@@ -1,3 +1,6 @@
+1.0.1	2026-12-31
+  - Remove the 19 T1-weighted structural MRI scans (sub-*/anat/sub-*_T1w.nii.gz), drop their IntendedFor links from sub-*_space-Other_coordsystem.json, and update README.md so the sEEG dataset contains no head MRI volumes.
+
 1.0.0	2026-12-27
   - Prepare the first public release from ScienceDB V1 (10.57760/sciencedb.43127). Document blank EDF dates and verification of the defaced T1w files against the reviewed upload.
   - Restore relative annex links to the 41 processed FIF files and reproduce the CC-BY-4.0 text from SPDX license list v3.27.0 in LICENSE. The terms are unchanged.

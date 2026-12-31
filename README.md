@@ -1,6 +1,6 @@
 # An sEEG dataset of natural Mandarin narrative comprehension
 
-This BIDS release contains raw stereo-EEG (sEEG) from 19 people listening to *The Straw House* in Mandarin. Each participant has one continuous EDF and one defaced T1-weighted MRI. The recordings total 29.74 hours, including time outside the approximately 80 minutes of story material.
+This BIDS release contains raw stereo-EEG (sEEG) from 19 people listening to *The Straw House* in Mandarin. Each participant has one continuous sEEG EDF recording (the 19 structural T1-weighted MRI volumes from ScienceDB V1 are omitted from this release). The recordings total 29.74 hours, including time outside the approximately 80 minutes of story material.
 
 ## Source
 
@@ -12,15 +12,15 @@ The source and this redistribution are licensed under [CC BY 4.0](LICENSE). The 
 
 ## Scope and changes
 
-All 19 V1 EDF recordings are retained. The 19 post-implant CT volumes were excluded because faces could be reconstructed. The 19 T1w scans were defaced. The release includes contact coordinates, speech features and linguistic annotations, preprocessing and validation code, tutorials and derived analyses. It excludes 25 compiled Python files and the source Git ignore file. There is no second copy of the original files under sourcedata.
+All 19 V1 EDF recordings are retained. The 19 post-implant CT volumes were excluded because faces could be reconstructed. The 19 T1w head MRI scans from ScienceDB V1 are also omitted from this sEEG release so no facial-feature uncertainty remains. The release includes contact coordinates, speech features and linguistic annotations, preprocessing and validation code, tutorials and derived analyses. It excludes 25 compiled Python files and the source Git ignore file. There is no second copy of the original files under sourcedata.
 
 Participant columns use BIDS names. The participant table adds coordinate row counts and regional summaries. Electrode tables include native and MNI coordinates, source anatomical labels and a coarse AAL3 lookup. The 2,882 implanted contacts reported by the authors and the 2,934 rows in the coordinate tables are different counts. Use the `n_implanted_contacts` column for the reported total.
 
-18 of the 19 participants are also in NEMAR dataset nm000605, which holds the authors' processed version of recordings from this cohort at 128 Hz. This dataset holds the raw recordings and MRI. The participant labels differ between the two, so count these 18 people only once when you use both. No mapping between the labels is given.
+18 of the 19 participants are also in NEMAR dataset nm000605, which holds the authors' processed version of recordings from this cohort at 128 Hz. This dataset holds the raw sEEG recordings. The participant labels differ between the two, so count these 18 people only once when you use both. No mapping between the labels is given.
 
 ## File layout
 
-Outside `derivatives/`, the 39 recording and imaging files comprise 19 raw EDFs in `sub-*/ieeg/`, 19 T1w scans in `sub-*/anat/` and one example high-gamma FIF in `Tutorial/outputs/`. The example reuses study data. Only the EDFs contribute to the recording hours.
+Outside `derivatives/`, the 20 signal files comprise 19 raw EDFs in `sub-*/ieeg/` and one example high-gamma FIF in `Tutorial/outputs/` (the 19 `sub-*/anat/` T1w MRI scans are omitted). The example reuses study data. Only the EDFs contribute to the recording hours.
 
 - `coords/` contains contact coordinates and anatomical labels. The participant folders also contain channel, event and electrode tables.
 - `stimuli/` contains speech features and annotations. The analysis scripts are in `code/` and the notebooks are in `Tutorial/`.
@@ -39,7 +39,7 @@ Each EDF stores 276 channels, including auxiliary and unlocalized inputs. Across
 
 In all 19 EDFs, the patient, recording, start date and start time fields are blank. The blank date fields contain no calendar dates. There is no EDF annotation channel. Event timing comes from separate TSV files. The [timing receipt](code/receipts/2026-10-22_sub-08-rate-block08.md) records comparisons with V1 checksums.
 
-FreeSurfer `mri_deface` was used on all 19 T1w images. The conversion checks recorded 1,056,923 to 2,070,555 zeroed face voxels per volume, unchanged geometry and no changes outside the face mask. The NIfTI description, auxiliary file and database name fields were empty or whitespace in all 19 reports. Frontal renderings were reviewed in October 2026. All 19 current SHA-256 annex keys match the original reviewed upload (commit `df1206827eeebad653b43b97d98b3b264c6310b6`). The SHA-256 digests of the 19 compressed files also match those keys. The current NIfTI headers have no extensions or text in the description, auxiliary file, database name or intent name fields. The key comparison links the current scans to the earlier visual review.
+The 19 T1-weighted structural head scans from ScienceDB V1 (along with their `IntendedFor` anatomical links in `sub-*_space-Other_coordsystem.json`) are omitted from this sEEG release; native and MNI152 contact coordinate tables remain in `sub-*/ieeg/` and `coords/`.
 
 [NeuralReport](derivatives/neuralreport/report.html) provides metadata and timeline quality checks for the 19 raw recordings.
 

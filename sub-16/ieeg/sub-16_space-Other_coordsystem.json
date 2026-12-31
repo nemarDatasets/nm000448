@@ -1,8 +1,5 @@
 {
   "iEEGCoordinateSystem": "Other",
   "iEEGCoordinateSystemDescription": "subject native space",
-  "iEEGCoordinateUnits": "n/a",
-  "IntendedFor": [
-    "bids::sub-16/anat/sub-16_T1w.nii.gz"
-  ]
+  "iEEGCoordinateUnits": "n/a"
 }
