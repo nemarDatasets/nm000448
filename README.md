@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000448-blue)](https://doi.org/10.82901/nemar.nm000448)
+
 # An sEEG dataset of natural Mandarin narrative comprehension
 
 This BIDS release contains raw stereo-EEG (sEEG) from 19 people listening to *The Straw House* in Mandarin. Each participant has one continuous sEEG EDF recording (the 19 structural T1-weighted MRI volumes from ScienceDB V1 are omitted from this release). The recordings total 29.74 hours, including time outside the approximately 80 minutes of story material.
