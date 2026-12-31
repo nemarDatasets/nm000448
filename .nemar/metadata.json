@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An sEEG dataset of natural Mandarin narrative comprehension",
-  "description": "This dataset contains raw stereo-EEG (sEEG) recordings from 19 participants with implanted depth electrodes who passively listened to an approximately 80-minute Mandarin audiobook, The Straw House. It totals 29.74 hours of continuous recordings and includes contact coordinates in native and MNI space, speech features, linguistic annotations, preprocessing code, tutorials and derived analyses. It supports research on natural language comprehension and intracranial neural responses to continuous speech.",
-  "methods_description": "Recordings were acquired with a Natus Quantum system and Sinovation depth electrodes, with 276 channels per EDF file. Sampling rates were 2048 Hz for 18 recordings and about 16385 Hz for one. Participants passively listened to a Mandarin audiobook, and event timing was stored in separate TSV files. Preprocessed derivatives use bipolar referencing.",
+  "description": "Raw stereo-EEG (sEEG) recordings from 19 participants with implanted depth electrodes who passively listened to a Mandarin audiobook, The Straw House. The recordings total 29.74 hours, including about 80 minutes of story material per participant. The release includes contact coordinates, speech features, linguistic annotations, and preprocessing and analysis code. It supports research on natural language comprehension in the human brain.",
+  "methods_description": "Recordings were acquired with a Natus Quantum system and Sinovation depth electrodes at 2048 Hz (18 EDFs) or about 16385 Hz (one EDF) while participants passively listened to the audiobook (task-TSH). Each EDF stores 276 channels. Preprocessed derivatives use bipolar referencing. Contact coordinates are provided in native and MNI152 spaces.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,19 +31,16 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "speech comprehension"
+      "term": "natural speech comprehension"
     },
     {
       "term": "Mandarin"
     },
     {
-      "term": "naturalistic listening"
+      "term": "narrative listening"
     },
     {
-      "term": "narrative"
+      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -84,7 +81,7 @@
     "ieeg"
   ],
   "sizes": [
-    "184 GB (226 files)"
+    "182 GB (182 files)"
   ],
   "formats": [
     ".csv",
@@ -106,5 +103,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4eb4b7236c41282ac0c704cd8e54a9115c5c7e4faa188105a02a4b0985df9b91"
+  "source_hash": "7dd0221c2a3c5c7c7defe6e05d3d7355fdd5be69df7b68e90cec3c538c0f71cd"
 }
